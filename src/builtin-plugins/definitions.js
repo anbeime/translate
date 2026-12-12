@@ -208,6 +208,12 @@ const contracts = {
     stream: true,
     usesMessages: true,
   },
+  ZhiYi: {
+    names: textCapabilities,
+    batch: true,
+    stream: true,
+    usesMessages: true,
+  },
   OpenRouter: {
     names: textCapabilities,
     batch: true,

@@ -1,0 +1,39 @@
+{
+  "_comment": "知易双语字幕插件 · Mac 预设配置。导入方式见 ZHIYI-MAC-DEPLOY.md 第 4 节。",
+  "_note": "此文件仅作配置参考，实际 provider 已在构建时预设进扩展。",
+
+  "translation": {
+    "provider": "ZhiYi",
+    "url": "http://39.108.254.228:9000/v1/chat/completions",
+    "modelListUrl": "http://39.108.254.228:9000/v1/models",
+    "model": "auto",
+    "apiKeyPlaceholder": "freellmapi-xxxxxxxx（从知易 llm_providers 表读取）",
+    "localAlternative": {
+      "_comment": "若 Mac 上自建了 FreeSwitch，改为此地址可零出域",
+      "url": "http://localhost:9000/v1/chat/completions",
+      "modelListUrl": "http://localhost:9000/v1/models"
+    }
+  },
+
+  "speech": {
+    "_comment": "macOS 本地 TTS，默认已启用，无需配置",
+    "provider": "SystemTTS",
+    "enabled": true,
+    "engineChain": ["chrome.tts", "speechSynthesis"],
+    "recommendedVoices": {
+      "zh-CN": ["Tingting", "Meijia", "Sinji"],
+      "en-US": ["Samantha", "Alex"]
+    },
+    "checkCommand": "say -v '?' | grep zh"
+  },
+
+  "writeback": {
+    "_comment": "生词/字幕回流到知易知识库。默认关闭，仅用户显式点击才触发。",
+    "enabled": false,
+    "baseUrl": "http://127.0.0.1:8000",
+    "endpoint": "/api/knowledge/cards",
+    "cardType": "blue",
+    "requiresSourceUrl": true,
+    "sourceNote": "溯源铁律：蓝卡必须带视频 URL（含 &t=秒 时间戳）"
+  }
+}

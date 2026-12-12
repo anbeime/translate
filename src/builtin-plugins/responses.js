@@ -32,6 +32,7 @@ import {
   OPT_TRANS_CLAUDE,
   OPT_TRANS_CLOUDFLAREAI,
   OPT_TRANS_OLLAMA,
+  OPT_TRANS_ZHIYI,
   OPT_TRANS_CUSTOMIZE,
 } from "../config";
 import { decodeHTMLTranslationText, decodeHTMLEntities } from "../libs/html";
@@ -299,5 +300,7 @@ export const nativeResponseParsers = {
   [OPT_TRANS_CLAUDE]: parseClaudeResponse,
   [OPT_TRANS_CLOUDFLAREAI]: parseCloudflareaiResponse,
   [OPT_TRANS_OLLAMA]: parseOllamaResponse,
+  // 知易 FreeSwitch 网关走标准 OpenAI 兼容响应结构。
+  [OPT_TRANS_ZHIYI]: parseEphoneaiResponse,
   [OPT_TRANS_CUSTOMIZE]: parseCustomizeResponse,
 };

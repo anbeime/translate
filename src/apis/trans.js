@@ -1131,14 +1131,7 @@ export async function* handleTranslate(texts, options) {
   };
   let completed = false;
   try {
-    if (!options.apiSetting.provider)
-      yield* handleNativeTranslate(texts, options);
-    else {
-      const { translatePlugin } = await import(
-        "../providers/translationAdapter"
-      );
-      yield* translatePlugin(texts, { ...options, nativeOptions: options });
-    }
+    yield* runWithZhiYiFallback(texts, options);
     completed = true;
     task.finish();
   } catch (error) {
@@ -1146,6 +1139,83 @@ export async function* handleTranslate(texts, options) {
     throw error;
   } finally {
     if (!completed) task.finish({ name: "AbortError" });
+  }
+}
+
+/**
+ * 知易跨引擎降级包装。
+ *
+ * 上游 v2.2.8 只保留「流式→非流式」降级，没有跨 provider 兜底。
+ * 这里补上「BuiltinAI 主 + ZhiYi 备」：主引擎（Chrome 端侧 Gemini Nano）
+ * 抛错或零产出时，自动用已配置的知易实例重跑一次。
+ *
+ * 不激活条件（任一满足即保持上游原行为）：
+ * - 用户在设置里关掉了降级开关
+ * - 没有已启用的知易实例
+ * - 主引擎本身就是知易（避免无意义自降级）
+ */
+async function* runWithZhiYiFallback(texts, options) {
+  const { pickZhiYiFallback, isFallbackEnabled } = await import(
+    "./zhiyiFallback"
+  );
+
+  const primary = options.apiSetting;
+  const run = async function* (t, o) {
+    if (!o.apiSetting.provider) yield* handleNativeTranslate(t, o);
+    else {
+      const { translatePlugin } = await import(
+        "../providers/translationAdapter"
+      );
+      yield* translatePlugin(t, { ...o, nativeOptions: o });
+    }
+  };
+
+  // 主引擎已是知易，或用户关闭降级 → 直通，零额外开销
+  if (primary?.apiType === "ZhiYi" || !(await isFallbackEnabled())) {
+    yield* run(texts, options);
+    return;
+  }
+
+  // 惰性解析备用实例：只在真的需要降级时才读 storage
+  let cached;
+  const resolveFallback = async () => {
+    if (cached !== undefined) return cached;
+    try {
+      const { getSettingWithDefault } = await import("../libs/storage");
+      const setting = await getSettingWithDefault();
+      cached = pickZhiYiFallback(setting?.transApis, primary?.apiSlug);
+    } catch {
+      cached = undefined;
+    }
+    return cached;
+  };
+
+  let produced = false;
+  try {
+    for await (const chunk of run(texts, options)) {
+      produced = true;
+      yield chunk;
+    }
+    // 仅非流式场景把「零产出」视为失败。
+    // 流式场景下「空 delta 轮」是合法的（上游明确约定整对不写历史，
+    // 见 trans.translate.test.js「空 delta 轮整对不写历史」），
+    // 此时 generator 可以正常结束而不 yield 任何 chunk，不能误判为失败。
+    // 注意 useStream 声明在 apiSetting 上，不在 options 顶层。
+    const streaming = Boolean(
+      options?.apiSetting?.useStream ?? options?.useStream
+    );
+    if (!produced && !streaming) throw new Error("EMPTY_TRANSLATION");
+  } catch (error) {
+    const fallback = await resolveFallback();
+    if (!fallback || fallback.apiSlug === primary?.apiSlug) throw error;
+
+    // 备用引擎一律非流式：主引擎异常场景下整段返回更稳，便于校验完整性
+    yield* run(texts, {
+      ...options,
+      apiSetting: fallback,
+      useStream: false,
+      fallbackFrom: primary?.apiSlug,
+    });
   }
 }
 

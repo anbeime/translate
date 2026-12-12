@@ -13,6 +13,7 @@ import {
   OPT_TRANS_GEMINI_2,
   OPT_TRANS_CLAUDE,
   OPT_TRANS_OLLAMA,
+  OPT_TRANS_ZHIYI,
   OPT_TRANS_OPENROUTER,
   OPT_TRANS_ORCAROUTER,
   OPT_TRANS_REQUESTY,
@@ -42,6 +43,7 @@ export function parseNativeDictionaryResponse(res, apiType) {
     case OPT_TRANS_ORCAROUTER:
     case OPT_TRANS_REQUESTY:
     case OPT_TRANS_OLLAMA:
+    case OPT_TRANS_ZHIYI:
       return res?.choices?.[0]?.message?.content || "";
     case OPT_TRANS_GEMINI:
       return geminiResponseText(res);
@@ -73,6 +75,7 @@ export function parseNativeSummaryResponse(res, apiType) {
     case OPT_TRANS_ORCAROUTER:
     case OPT_TRANS_REQUESTY:
     case OPT_TRANS_OLLAMA:
+    case OPT_TRANS_ZHIYI:
       return res?.choices?.[0]?.message?.content?.trim() || "";
     case OPT_TRANS_GEMINI:
       return geminiResponseText(res).trim() || "";
@@ -116,6 +119,7 @@ export async function parseNativeSubtitleResponse(
     case OPT_TRANS_ORCAROUTER:
     case OPT_TRANS_REQUESTY:
     case OPT_TRANS_OLLAMA:
+    case OPT_TRANS_ZHIYI:
       return parseSTRes(
         res?.choices?.[0]?.message?.content ?? "",
         events,

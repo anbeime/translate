@@ -32,6 +32,7 @@ import {
   OPT_TRANS_CLAUDE,
   OPT_TRANS_CLOUDFLAREAI,
   OPT_TRANS_OLLAMA,
+  OPT_TRANS_ZHIYI,
   OPT_TRANS_OPENROUTER,
   OPT_TRANS_ORCAROUTER,
   OPT_TRANS_REQUESTY,
@@ -209,6 +210,15 @@ export const NATIVE_PRESET_OVERRIDES = {
     url: "http://localhost:11434/v1/chat/completions",
     modelListUrl: "http://localhost:11434/v1/models",
     model: "qwen3.5:4b",
+    ...defaultAiApiOpts,
+  },
+  [OPT_TRANS_ZHIYI]: {
+    // 知易 FreeSwitch 网关：OpenAI 兼容，默认走云端 9000（291+ 模型）。
+    // model 固定 auto，由网关侧路由，避免单模型配额 429（知识卡 #8277）。
+    // 本机自建网关可把 host 改为 http://localhost:9000/v1。
+    url: "http://39.108.254.228:9000/v1/chat/completions",
+    modelListUrl: "http://39.108.254.228:9000/v1/models",
+    model: "auto",
     ...defaultAiApiOpts,
   },
   [OPT_TRANS_OPENROUTER]: {

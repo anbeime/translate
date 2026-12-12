@@ -13,6 +13,7 @@ import {
   OPT_TRANS_GEMINI_2,
   OPT_TRANS_CLAUDE,
   OPT_TRANS_OLLAMA,
+  OPT_TRANS_ZHIYI,
   OPT_TRANS_OPENROUTER,
   OPT_TRANS_ORCAROUTER,
   OPT_TRANS_REQUESTY,
@@ -558,6 +559,11 @@ export const THINKING_API_REGISTRY = {
   [OPT_TRANS_OLLAMA]: {
     adapter: "openai",
     resolveCapability: ({ model }) => getOllamaCapability(model),
+  },
+  [OPT_TRANS_ZHIYI]: {
+    // 知易网关聚合多家模型（claude/kimi/glm/qwen 等），思考能力按 OpenAI 通用规则推断。
+    adapter: "openai",
+    resolveCapability: ({ model }) => getOpenAIThinkingCapability(model),
   },
   [OPT_TRANS_ORCAROUTER]: {
     adapter: "openai",

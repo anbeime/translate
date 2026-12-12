@@ -29,6 +29,7 @@ import {
   OPT_TRANS_CLAUDE,
   OPT_TRANS_CLOUDFLAREAI,
   OPT_TRANS_OLLAMA,
+  OPT_TRANS_ZHIYI,
   OPT_TRANS_OPENROUTER,
   OPT_TRANS_ORCAROUTER,
   OPT_TRANS_REQUESTY,
@@ -126,6 +127,8 @@ const genReqFuncs = {
   [OPT_TRANS_CLAUDE]: genClaude,
   [OPT_TRANS_CLOUDFLAREAI]: genCloudflareAI,
   [OPT_TRANS_OLLAMA]: genOllama,
+  // 知易 FreeSwitch 网关为 OpenAI 兼容协议，直接复用 genOpenAI（同 DeepSeek/SiliconFlow）。
+  [OPT_TRANS_ZHIYI]: genOpenAI,
   [OPT_TRANS_OPENROUTER]: genOpenRouter,
   [OPT_TRANS_ORCAROUTER]: genOrcaRouter,
   [OPT_TRANS_REQUESTY]: genRequesty,
