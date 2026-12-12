@@ -1,5 +1,10 @@
 # KISS Translator 简约翻译
 
+> **本仓库是 [Translate · 知易双语字幕翻译](PROJECT.md) 项目**，
+> 基于上游 KISS Translator 的衍生作品（GPL-3.0）。
+> 知易 FreeSwitch 引擎接入、Chrome 端侧翻译降级链、知识库回流等改造说明见 **[PROJECT.md](PROJECT.md)**。
+> 以下为上游原始文档。
+
 [English](README.en.md) | [中文](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 [![GitHub Release](https://img.shields.io/github/v/release/fishjar/kiss-translator?color=blue)](https://github.com/fishjar/kiss-translator/releases)
