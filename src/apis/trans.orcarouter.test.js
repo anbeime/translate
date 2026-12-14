@@ -126,8 +126,8 @@ describe("OrcaRouter interface", () => {
     expect(init.headers).toMatchObject({
       Authorization: "Bearer sk-orca-test-key",
       "Content-type": "application/json",
-      "HTTP-Referer": "https://fishjar.github.io/kiss-translator/",
-      "X-Title": "KISS Translator",
+      "HTTP-Referer": "https://github.com/anbeime/translate",
+      "X-Title": "ZhiYi Translate",
     });
 
     const body = JSON.parse(init.body);

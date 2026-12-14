@@ -57,6 +57,7 @@
     "version:major": "zx src/scripts/update-version.mjs major",
     "version:set": "zx src/scripts/update-version.mjs set",
     "build:chrome": "zx src/scripts/build-task.mjs --target=chrome",
+    "build:zhiyi": "zx src/scripts/build-task.mjs --target=chrome && node brand-zhiyi.mjs",
     "build:chrome:clean": "zx src/scripts/build-task.mjs --target=chrome --rebuild-local-ai",
     "build:local-ai": "node src/scripts/local-ai-cache.mjs",
     "build:edge": "zx src/scripts/build-task.mjs --target=edge",
