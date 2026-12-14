@@ -6334,6 +6334,16 @@ export const I18N = {
     tr: `Pano erişimi verilmediği için özellik devre dışı kalır`,
     vi: `Chưa cấp quyền đọc bảng nhớ tạm nên tính năng vẫn tắt`,
   },
+  // 知易自建版独有：知识库设置页入口（配置后端地址 + 生词回流）。
+  zhiyi_knowledge_base: {
+    zh: `知易知识库`,
+    en: `ZhiYi Knowledge Base`,
+    zh_TW: `知易知識庫`,
+    ja: `ZhiYi ナレッジベース`,
+    ko: `ZhiYi 지식 베이스`,
+    tr: `ZhiYi Bilgi Tabanı`,
+    vi: "Kho tri thức ZhiYi",
+  },
   // Lite 版在设置页弹出的「端侧模型不可用」提示。
   // 上游 Layout.js:435/449 引用了这两个 key 但 i18n 未注册，
   // 导致中文界面回退到英文兜底文案，此处补齐。

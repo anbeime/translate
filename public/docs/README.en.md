@@ -103,15 +103,16 @@ Scan to join our WeChat group, or follow the official account for updates:
 
 | WeChat group | Official account |
 |---|---|
-| ![WeChat group](https://raw.githubusercontent.com/anbeime/skill/main/images/wechat-qr.jpg) | ![Official account](https://raw.githubusercontent.com/anbeime/skill/main/images/gzh-qr-topgo.jpg) |
+| ![WeChat group](images/wechat-qr.jpg) | ![Official account](images/gzh-qr-topgo.jpg) |
 
-Questions are also welcome in [Discussions](https://github.com/anbeime/translate/discussions).
+Questions are also welcome in [Discussions](https://github.com/anbeime/translate/discussions),
+or visit the ZhiYi site at [skill.miyucaicai.cn](https://skill.miyucaicai.cn/).
 
 ---
 
 ## Related projects
 
-- [anbeime/skill](https://github.com/anbeime/skill) — ZhiYi skill repository
+- [anbeime/skill](https://github.com/anbeime/skill) — ZhiYi skill repository · [site](https://skill.miyucaicai.cn/)
 - [anbeime/kiss-rules](https://github.com/anbeime/kiss-rules) — site adaptation rules
 - [anbeime/kiss-worker](https://github.com/anbeime/kiss-worker) — self-hosted sync service
 

@@ -187,6 +187,16 @@ export default function Navigator({
               DescriptionRoundedIcon,
             ],
             ["words", i18n("favorite_words"), "/words", BookmarksRoundedIcon],
+            // 知易知识库：配置后端地址 + 把生词/字幕回流到知易。
+            // 这是知易自建版独有的入口，上游没有此页。
+            // 图标复用已导入的 CloudSyncRoundedIcon，避免改生成文件
+            // src/components/icons/index.js（AGENTS.md 红线 3 要求走 pnpm gen:icons）。
+            [
+              "zhiyi",
+              i18n("zhiyi_knowledge_base", "知易知识库"),
+              "/zhiyi",
+              CloudSyncRoundedIcon,
+            ],
           ],
         },
         {

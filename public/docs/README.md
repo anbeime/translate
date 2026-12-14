@@ -101,15 +101,16 @@ http://39.108.254.228:9000/v1
 
 | 微信群 | 公众号 |
 |---|---|
-| ![微信群](https://raw.githubusercontent.com/anbeime/skill/main/images/wechat-qr.jpg) | ![公众号](https://raw.githubusercontent.com/anbeime/skill/main/images/gzh-qr-topgo.jpg) |
+| ![微信群](images/wechat-qr.jpg) | ![公众号](images/gzh-qr-topgo.jpg) |
 
-也欢迎在 [Discussions](https://github.com/anbeime/translate/discussions) 提问交流。
+也欢迎在 [Discussions](https://github.com/anbeime/translate/discussions) 提问交流，
+或访问知易站点 [skill.miyucaicai.cn](https://skill.miyucaicai.cn/)。
 
 ---
 
 ## 相关项目
 
-- [anbeime/skill](https://github.com/anbeime/skill) —— 知易技能仓库
+- [anbeime/skill](https://github.com/anbeime/skill) —— 知易技能仓库 · [站点](https://skill.miyucaicai.cn/)
 - [anbeime/kiss-rules](https://github.com/anbeime/kiss-rules) —— 网站适配规则库
 - [anbeime/kiss-worker](https://github.com/anbeime/kiss-worker) —— 自建同步服务
 

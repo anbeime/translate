@@ -25,19 +25,21 @@ beforeEach(() => {
     { id: 3, url: "http://localhost:3000/file-translate.html-extra" },
     { id: 4, url: "https://example.com/file-translate.html" },
     { id: 5 },
+    // tab 1 与 tab 6 必须落在不同的合法页面上，否则会被去重成 1 个。
+    // 白名单收敛为单一站点后，改用同站点的无 .html 变体。
     {
       id: 6,
-      url: "https://kiss-translator-dev.rayjar.com/file-translate?test=1#preview",
+      url: FILE_WEB_URL.replace(".html", "?test=1#preview"),
     },
     {
       id: 7,
-      url: "https://kiss-translator-dev.rayjar.com/file-translate-extra",
+      url: `${FILE_WEB_URL}-extra`,
     },
     {
       id: 8,
-      url: "https://kiss-translator-dev.rayjar.com/file-translate/other",
+      url: `${FILE_WEB_URL}/other`,
     },
-    { id: 9, url: "https://kiss-translator-dev.rayjar.com/file-translate/" },
+    { id: 9, url: `${FILE_WEB_URL}/` },
   ]);
   browser.scripting.executeScript.mockResolvedValue([]);
   browser.tabs.executeScript.mockResolvedValue([]);
@@ -87,13 +89,11 @@ test("one closed or inaccessible tab does not prevent other recoveries", async (
 });
 
 for (const manifestVersion of [2, 3]) {
-  test.each([
-    "https://kiss-translator-dev.pages.dev/file-translate.html",
-    "https://kiss-translator-dev.pages.dev/file-translate",
-    "https://kiss-translator.pages.dev/file-translate.html",
-    "https://kiss-translator.pages.dev/file-translate",
-  ])(
-    `restores Pages URL %s in MV${manifestVersion} only in the top frame`,
+  // 知易自建版：白名单已收敛为自有站点（skill.miyucaicai.cn），
+  // 这里直接基于 FILE_WEB_URL 构造正/负例，不再硬编码上游 Pages 域名。
+  const pageUrl = FILE_WEB_URL;
+  test.each([`${pageUrl}?test=1#preview`, pageUrl])(
+    `restores allowed URL %s in MV${manifestVersion} only in the top frame`,
     async (url) => {
       process.env.REACT_APP_CLIENT =
         manifestVersion === 2 ? "firefox" : "chrome";
@@ -101,11 +101,14 @@ for (const manifestVersion of [2, 3]) {
         manifest_version: manifestVersion,
       });
       browser.tabs.query.mockResolvedValue([
-        { id: 1, url: `${url}?test=1#preview` },
-        { id: 2, url: `${url}-extra` },
-        { id: 3, url: `${url}/other` },
-        { id: 4, url: `${url}/` },
-        { id: 5, url: url.replace("https://", "https://preview.") },
+        { id: 1, url },
+        { id: 2, url: `${pageUrl}-extra` },
+        { id: 3, url: `${pageUrl}/other` },
+        { id: 4, url: `${pageUrl}/` },
+        {
+          id: 5,
+          url: pageUrl.replace("https://", "https://preview."),
+        },
       ]);
       await restoreFileTranslationBridges();
       if (manifestVersion === 2) {

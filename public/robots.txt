@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kiss-translator.rayjar.com/sitemap.xml
+Sitemap: https://skill.miyucaicai.cn/sitemap.xml

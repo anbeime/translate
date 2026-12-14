@@ -137,13 +137,12 @@ for (const target of ["edge-dev", "chrome", "firefox"])
       bridge.matches.filter((url) => url.startsWith("https:")),
       sites.map((url) => `${url}*`)
     );
-    for (const base of [
-      "https://kiss-translator.rayjar.com",
-      "https://fishjar.github.io/kiss-translator",
-      "https://kiss-translator-dev.rayjar.com",
-      "https://kiss-translator-dev.pages.dev",
-      "https://kiss-translator.pages.dev",
-    ]) {
+    // 上游曾在此处硬编码一份上游站点清单做二次断言，与上面的
+    // `sites.map(...)` 完全重复，且品牌化后会因站点收敛而失效。
+    // 白名单的唯一真相源是 src/config/fileTranslationSites.json，
+    // 保留上面的动态断言即可（知易自建版白名单已收敛为自有站点）。
+    for (const site of sites) {
+      const base = new URL(site).origin;
       assert.ok(bridge.matches.includes(`${base}/file-translate.html*`));
       assert.ok(bridge.matches.includes(`${base}/file-translate*`));
     }
