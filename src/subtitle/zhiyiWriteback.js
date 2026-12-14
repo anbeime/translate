@@ -1,3 +1,4 @@
+/* global chrome */
 /**
  * 知易回流模块（ZhiYi writeback）
  *

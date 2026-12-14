@@ -36,6 +36,8 @@ import TerminologyTables from "./TerminologyTables";
 import InputSetting from "./InputSetting";
 import Tranbox from "./Tranbox";
 import FavWords from "./FavWords";
+// 知易自建版独有：知识库设置页（配置后端地址 + 生词回流）。
+import ZhiYi from "./ZhiYi";
 import Playgound from "./Playground";
 import MouseHoverSetting from "./MouseHover";
 import SubtitleSetting from "./Subtitle";
@@ -198,6 +200,7 @@ function OptionsRouter({ pendingKeys }) {
           <Route path="terms" element={<TerminologyTables />} />
           <Route path="sync" element={<SyncSetting />} />
           <Route path="words" element={<FavWords />} />
+          <Route path="zhiyi" element={<ZhiYi />} />
           <Route path="playground" element={<OptionsPlayground />} />
           <Route path="about" element={<About />} />
           {isExt && <Route path="diagnostics" element={<Diagnostics />} />}

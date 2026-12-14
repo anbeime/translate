@@ -7,7 +7,8 @@ import Button from "@mui/material/Button";
 import Logo from "../../components/Logo";
 import { SettingsAdvanced } from "./SettingsCard";
 
-// What the README's HTML blocks (e.g. the sponsors table) may use.
+// README 里允许渲染的 HTML 块白名单（表格、段落等结构化内容）。
+// 知易自建版的本地 README 不含上游的赞助商表格，此处保持兼容。
 const README_HTML = {
   RETURN_DOM_FRAGMENT: true,
   ALLOWED_TAGS: [

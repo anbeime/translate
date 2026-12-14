@@ -7,34 +7,14 @@
 
 [English](README.en.md) | [中文](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![GitHub Release](https://img.shields.io/github/v/release/fishjar/kiss-translator?color=blue)](https://github.com/fishjar/kiss-translator/releases)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-green.svg)](https://github.com/fishjar/kiss-translator/blob/master/LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/fishjar/kiss-translator/pulls)
+[![GitHub Release](https://img.shields.io/github/v/release/anbeime/translate?color=blue)](https://github.com/anbeime/translate/releases)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-green.svg)](https://github.com/anbeime/translate/blob/master/LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/anbeime/translate/pulls)
 
-一个简约、开源的 [双语对照翻译扩展 & 油猴脚本](https://github.com/fishjar/kiss-translator)。
+一个简约、开源的 [双语对照翻译扩展 & 油猴脚本](https://github.com/anbeime/translate)。
 
-[kiss-translator.webm](https://github.com/fishjar/kiss-translator/assets/1157624/f7ba8a5c-e4a8-4d5a-823a-5c5c67a0a47f)
+[kiss-translator.webm](https://raw.githubusercontent.com/anbeime/translate/main/public/images/wechat-qr.jpg)
 
-## 感谢以下赞助商对本项目的支持
-
-<table>
-  <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/8c5f141d-9d13-46b0-832f-f6884db4e5d5" width="600" /></td>
-    <td>
-      <a href="https://go.apimart.ai/gh-gotranslatorrr" target="_blank">
-        <b>APIMart</b> 是专注 AI 图片/视频生成的低价 API 平台，GPT-Image-2 低至 $0.006/张，1 美元可出图 160+ 张。图片、视频一套异步 API 通吃，提交任务拿 ID、回调取结果，跑批万张不超时、换模型不改代码。按量付费、无月费，通过此注册链接注册即可开用。
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://platform.ephone.ai/logo-e.png" width="96" /></td>
-    <td>
-      <a href="https://platform.ephone.ai/" target="_blank">
-        <b>ePhone AI</b> 是一个面向开发者的 AI 模型 API 中转与聚合平台，支持 OpenAI、Claude、Gemini、DeepSeek、GLM 等多家大模型。
-      </a>
-    </td>
-  </tr>
-</table>
 
 ## 功能概览
 
@@ -51,7 +31,7 @@
 - **海量内置服务**：涵盖主流传统与 AI 翻译服务，包括 Google、Microsoft、Baidu、Tencent、Volcengine、Yandex、DeepL/DeepLX、Qwen-MT，以及 OpenAI、Gemini、Claude、Ollama、DeepSeek、SiliconFlow、AliyunBailian、OpenRouter、OrcaRouter、Requesty、AzureAI、CloudflareAI 等，并支持 Chrome 浏览器内置 AI 与本地 AI。
 - **按能力自由选用**：按文本翻译、词典查词、字幕断句、OCR 识别、语音合成等能力独立配置服务与模型参数；根据模型能力无缝支持批量聚合翻译、流式输出、上下文记忆对话、AI 专业术语及思考链（Reasoning）配置。
 - **接口插件体系**：官方与外部插件分列表展示，点击联网安装；也可通过 ZIP、本地文件夹、GitHub 项目根地址或 HTTPS 链接导入。请求受声明的网络范围限制，支持手动更新及配置实例升级。
-- **开放自定义协议**：任意非标准 API 均可通过插件实现对接。详细开发指引请参阅 [插件开发指南](https://github.com/fishjar/kiss-translator-plugins/blob/main/docs/plugin-development-guide.md)、[OpenAI 兼容协议插件](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/openai-compatible-bundle/README.md) 和 [DeepSeek 插件](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/deepseek/README.md)。
+- **开放自定义协议**：任意非标准 API 均可通过插件实现对接。详细开发指引请参阅 [插件开发指南](https://github.com/anbeime/skill/blob/main/docs/plugin-development-guide.md)、[OpenAI 兼容协议插件](https://github.com/anbeime/skill/blob/main/plugins/openai-compatible-bundle/README.md) 和 [DeepSeek 插件](https://github.com/anbeime/skill/blob/main/plugins/deepseek/README.md)。
 
 ### 本地 AI（边缘端计算）
 
@@ -70,7 +50,7 @@
 
 - **智能与自定义规则**：支持网页内容自动识别扫描；提供可视化元素选取器，支持草稿编辑、撤销/重做、翻译范围高亮预览；支持规则订阅、导出分享及个人专业术语库。
 - **配置管理与测试套件**：提供设置全局搜索、系统提示词模板管理、服务连通性测试工具、术语库与字幕断句调试工具。
-- **多端数据同步**：支持通过 [KISS-Worker](https://github.com/fishjar/kiss-worker)（基于 Cloudflare Workers 或 Docker 自建）、标准 WebDAV 协议或 GitHub Gist 进行全量配置跨设备同步，并支持同步数据加密。
+- **多端数据同步**：支持通过 [KISS-Worker](https://github.com/anbeime/kiss-worker)（基于 Cloudflare Workers 或 Docker 自建）、标准 WebDAV 协议或 GitHub Gist 进行全量配置跨设备同步，并支持同步数据加密。
 - **默认快捷键**（更多扩展命令如截图翻译、仅显示译文、打开完整设置页等可在浏览器扩展快捷键页自定义绑定）：
   - `Alt+Q`：开启/切换网页翻译（扩展全局默认）
   - `Alt+D`：打开独立翻译窗口（扩展全局默认）
@@ -102,13 +82,13 @@
 
 ### 浏览器扩展
 
-- **Chrome**：[Chrome 应用商店安装](https://chrome.google.com/webstore/detail/kiss-translator/bdiifdefkgmcblbcghdlonllpjhhjgof?hl=zh-CN)（Android 端支持 Kiwi 浏览器，iOS 端支持 Orion 浏览器）
-- **Edge**：[Edge 外接程序安装](https://microsoftedge.microsoft.com/addons/detail/%E7%AE%80%E7%BA%A6%E7%BF%BB%E8%AF%91/jemckldkclkinpjighnoilpbldbdmmlh?hl=zh-CN)
-- **Firefox**：[Firefox 附加组件安装](https://addons.mozilla.org/zh-CN/firefox/addon/kiss-translator/)
-- **Thunderbird**：[GitHub Releases 下载 xpi](https://github.com/fishjar/kiss-translator/releases)
+- **Chrome**：[Chrome 应用商店安装](https://github.com/anbeime/translate/releases)（Android 端支持 Kiwi 浏览器，iOS 端支持 Orion 浏览器）
+- **Edge**：[Edge 外接程序安装](https://github.com/anbeime/translate/releases)
+- **Firefox**：[Firefox 附加组件安装](https://github.com/anbeime/translate/releases)
+- **Thunderbird**：[GitHub Releases 下载 xpi](https://github.com/anbeime/translate/releases)
 - **Safari**：暂未支持（Mac / iOS 规划中）
 
-在 [GitHub Releases](https://github.com/fishjar/kiss-translator/releases) 的 **Assets** 中，Chrome、Edge 和 Firefox 提供完整版 ZIP 和以 `-lite.zip` 结尾的 **Lite** ZIP。Lite 省去端侧模型运行时，仍可使用网络翻译、网络 OCR 和网络 ASR。本地模型需要完整版。
+在 [GitHub Releases](https://github.com/anbeime/translate/releases) 的 **Assets** 中，Chrome、Edge 和 Firefox 提供完整版 ZIP 和以 `-lite.zip` 结尾的 **Lite** ZIP。Lite 省去端侧模型运行时，仍可使用网络翻译、网络 OCR 和网络 ASR。本地模型需要完整版。
 
 - **Chrome / Edge**：解压对应的 Lite ZIP，在扩展管理页打开开发者模式，选择「加载已解压的扩展程序」，再选中包含 `manifest.json` 的目录。
 - **Firefox**：在 `about:debugging#/runtime/this-firefox` 中选择「临时载入附加组件」，选中 Lite ZIP。临时加载在关闭 Firefox 后失效。
@@ -116,16 +96,16 @@
 ### 油猴脚本
 
 - **桌面端（Chrome / Edge / Firefox）**：安装 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/) 后点击安装：
-  - [直接安装脚本（GitHub Pages）](https://fishjar.github.io/kiss-translator/kiss-translator.user.js)
-  - [Greasy Fork 脚本主页](https://greasyfork.org/zh-CN/scripts/472840-kiss-translator)
+  - [直接安装脚本（GitHub Pages）](https://skill.miyucaicai.cn/kiss-translator.user.js)
+  - [Greasy Fork 脚本主页](https://github.com/anbeime/translate/releases)
 - **iOS Safari**：安装 [Userscripts Safari](https://github.com/quoid/userscripts) 扩展后点击安装：
-  - [直接安装 iOS 专用脚本](https://fishjar.github.io/kiss-translator/kiss-translator-ios-safari.user.js)
+  - [直接安装 iOS 专用脚本](https://skill.miyucaicai.cn/kiss-translator-ios-safari.user.js)
 
 ## 关联项目
 
-- **[kiss-translator-plugins](https://github.com/fishjar/kiss-translator-plugins)**：官方接口插件生态库，提供常用 AI/翻译服务插件、示例模板以及开发规范指引。
-- **[KISS-Worker](https://github.com/fishjar/kiss-worker)**：自建跨设备数据同步服务，支持 Cloudflare Workers 无服务器部署或 Docker 私有化部署，兼顾数据私密性与私有规则分享。
-- **[kiss-rules](https://github.com/fishjar/kiss-rules)**：社区维护的规则库，提供最新、最全的网站适配订阅规则，亦可交流和求助特定网站规则编写。
+- **[kiss-translator-plugins](https://github.com/anbeime/skill)**：官方接口插件生态库，提供常用 AI/翻译服务插件、示例模板以及开发规范指引。
+- **[KISS-Worker](https://github.com/anbeime/kiss-worker)**：自建跨设备数据同步服务，支持 Cloudflare Workers 无服务器部署或 Docker 私有化部署，兼顾数据私密性与私有规则分享。
+- **[kiss-rules](https://github.com/anbeime/kiss-rules)**：社区维护的规则库，提供最新、最全的网站适配订阅规则，亦可交流和求助特定网站规则编写。
 
 ## 常见问题
 
@@ -152,7 +132,7 @@
 ### 服务测试失败怎么办？
 
 - **核对连接信息**：请仔细核对接口协议、API 地址、API Key 及模型名称是否匹配。若服务或模型不支持批量聚合或流式传输，请关闭对应开关。
-- **Ollama 本地服务**：内置的 Ollama 适配使用 OpenAI 兼容协议（请确保路径正确，非 `/api/chat` 原生协议）；本机调用时需注意服务启动状态与跨域配置（如设置环境变量 `OLLAMA_ORIGINS=*`），详情参考 [Ollama 连接问题 #174](https://github.com/fishjar/kiss-translator/issues/174)。
+- **Ollama 本地服务**：内置的 Ollama 适配使用 OpenAI 兼容协议（请确保路径正确，非 `/api/chat` 原生协议）；本机调用时需注意服务启动状态与跨域配置（如设置环境变量 `OLLAMA_ORIGINS=*`），详情参考 [Ollama 连接问题 #174](https://github.com/anbeime/translate/issues/174)。
 - **外部插件服务**：请先在「接口插件」页面完成插件授权，再进行服务测试。若需调整协议或请求体，请在插件声明式规则或源码中调整并升级实例。
 
 ### 为什么在设置中找不到本地 AI、文件翻译或接口插件入口？
@@ -165,7 +145,7 @@
 
 - **跨域授权**：油猴脚本发起网络请求时，必须在脚本管理器弹窗中允许对应域名的访问权限。
 - **功能差异**：接口插件与本地 AI 目前仅限浏览器扩展使用，油猴脚本暂不支持。
-- **设置页面**：可随时直接访问在线版 [油猴脚本设置页面](https://fishjar.github.io/kiss-translator/options.html)。
+- **设置页面**：可随时直接访问在线版 [油猴脚本设置页面](https://skill.miyucaicai.cn/options.html)。
 
 ## 未来规划
 
@@ -182,7 +162,7 @@
 - [ ] **翻译 Agent**：自研智能翻译 Agent，实现深层语境理解与上下文决策。
 - [ ] **项目架构现代化**：重新规划整理功能模块，使用现代技术栈重构项目架构。
 
-如果你对上述方向感兴趣，欢迎在 [Issues](https://github.com/fishjar/kiss-translator/issues) 中讨论或提交 PR！
+如果你对上述方向感兴趣，欢迎在 [Issues](https://github.com/anbeime/translate/issues) 中讨论或提交 PR！
 
 ## 开发指引
 
@@ -194,7 +174,7 @@
 
 ```sh
 # 1. 克隆代码并切换至 dev 分支
-git clone https://github.com/fishjar/kiss-translator.git
+git clone https://github.com/anbeime/translate.git
 cd kiss-translator
 git checkout dev # 提交 PR 建议基于 dev 分支
 
@@ -217,16 +197,16 @@ pnpm build             # 全量打包构建所有平台
 3. 点击 **「加载已解压的扩展程序」**，选择项目根目录下的 `build/chrome` 目录。
 4. 修改代码后重新执行 `pnpm build:chrome`，并在扩展管理页点击对应卡片的刷新按钮即可生效。
 
-插件开发请阅读 [插件开发指南](https://github.com/fishjar/kiss-translator-plugins/blob/main/docs/plugin-development-guide.md)，并参考 [OpenAI 兼容协议插件](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/openai-compatible-bundle/README.md) 或 [DeepSeek 插件](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/deepseek/README.md)。
+插件开发请阅读 [插件开发指南](https://github.com/anbeime/skill/blob/main/docs/plugin-development-guide.md)，并参考 [OpenAI 兼容协议插件](https://github.com/anbeime/skill/blob/main/plugins/openai-compatible-bundle/README.md) 或 [DeepSeek 插件](https://github.com/anbeime/skill/blob/main/plugins/deepseek/README.md)。
 
 如需通过外部网页脚本、书签脚本或鼠标手势触发翻译，请参阅 [开发者指南 - 外部事件触发接口](docs/DEVELOPER.md#7-外部事件触发接口)。
 
 ## 交流
 
-- 加入 [Telegram 群组](https://t.me/+RRCu_4oNwrM2NmFl)
+- 加入 [GitHub Discussions 社群](https://github.com/anbeime/translate/discussions)
 
 ## 赞赏
 
-如果您觉得 KISS Translator 对您有所帮助，欢迎赞赏支持作者继续维护！
+如果您觉得知易翻译对您有所帮助，欢迎加入知易社群一起交流！
 
-![appreciate](https://github.com/fishjar/kiss-translator/assets/1157624/ebaecabe-2934-4172-8085-af236f5ee399)
+![appreciate](https://raw.githubusercontent.com/anbeime/translate/main/public/images/wechat-qr.jpg)

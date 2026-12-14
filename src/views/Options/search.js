@@ -248,6 +248,15 @@ export const SETTINGS_SEARCH_KEYS = {
     "sync_now",
   ],
   words: ["export_translation"],
+  // 知易自建版独有：知识库设置页的检索关键词。
+  zhiyi: [
+    "zhiyi_backend_url",
+    "zhiyi_backend_hint",
+    "zhiyi_save",
+    "zhiyi_test_connection",
+    "zhiyi_writeback_title",
+    "zhiyi_writeback_now",
+  ],
   playground: [
     "playground_merge_single_line_breaks",
     "subtitle_segmentation",
@@ -359,6 +368,7 @@ export const SETTINGS_SEARCH_PAGES = {
   "/prompts": "prompts",
   "/sync": "sync",
   "/words": "words",
+  "/zhiyi": "zhiyi",
   "/playground": "playground",
   "/about": "about",
 };

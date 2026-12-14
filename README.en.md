@@ -1,35 +1,12 @@
-# KISS Translator
+# ZhiYi Translate
 
 [English](README.en.md) | [中文](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![GitHub Release](https://img.shields.io/github/v/release/fishjar/kiss-translator?color=blue)](https://github.com/fishjar/kiss-translator/releases)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-green.svg)](https://github.com/fishjar/kiss-translator/blob/master/LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/fishjar/kiss-translator/pulls)
+[![GitHub Release](https://img.shields.io/github/v/release/anbeime/translate?color=blue)](https://github.com/anbeime/translate/releases)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-green.svg)](https://github.com/anbeime/translate/blob/master/LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/anbeime/translate/pulls)
 
-A simple, open-source [bilingual translation extension & userscript](https://github.com/fishjar/kiss-translator).
-
-[kiss-translator.webm](https://github.com/fishjar/kiss-translator/assets/1157624/f7ba8a5c-e4a8-4d5a-823a-5c5c67a0a47f)
-
-## Thanks to the following sponsors for supporting this project
-
-<table>
-  <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/8c5f141d-9d13-46b0-832f-f6884db4e5d5" width="600" /></td>
-    <td>
-      <a href="https://go.apimart.ai/gh-gotranslatorrr" target="_blank">
-        <b>APIMart</b> is a low-cost API platform for AI image & video generation — GPT-Image-2 from $0.006/image, 160+ images per dollar. One async API covers both image and video: submit a task, get an ID, fetch results via polling or callback. Batch tens of thousands of images without timeouts, switch models without changing code. Pay-as-you-go with no monthly fee — sign up here to get started.
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://platform.ephone.ai/logo-e.png" width="96" /></td>
-    <td>
-      <a href="https://platform.ephone.ai/" target="_blank">
-        <b>ePhone AI</b> is an AI model API relay and aggregation platform for developers, supporting multiple large models such as OpenAI, Claude, Gemini, DeepSeek, and GLM.
-      </a>
-    </td>
-  </tr>
-</table>
+A simple, open-source [bilingual translation extension & userscript](https://github.com/anbeime/translate).
 
 ## Features
 
@@ -46,7 +23,7 @@ A simple, open-source [bilingual translation extension & userscript](https://git
 - **Extensive built-in services**: Supports major traditional and AI translation services, including Google, Microsoft, Baidu, Tencent, Volcengine, Yandex, DeepL/DeepLX, Qwen-MT, OpenAI, Gemini, Claude, Ollama, DeepSeek, SiliconFlow, AliyunBailian, OpenRouter, OrcaRouter, Requesty, AzureAI, CloudflareAI, and more, plus browser built-in AI and Local AI.
 - **Select by capability**: Independently configure services and model parameters for text translation, dictionary lookup, subtitle segmentation, OCR recognition, or speech synthesis; supports batch aggregation, streaming responses, multi-turn conversation memory, AI glossaries, and reasoning settings based on model capabilities.
 - **Provider plugin ecosystem**: Browse separate official and external plugin lists and click to install online, or import ZIP archives, local folders, GitHub repository root URLs, or HTTPS links. Requests are restricted to declared network scopes; package updates and saved instance upgrades are manual.
-- **Open custom protocols**: Connect any non-standard API via plugins. See the [plugin development guide (Chinese)](https://github.com/fishjar/kiss-translator-plugins/blob/main/docs/plugin-development-guide.md), [OpenAI-compatible plugin](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/openai-compatible-bundle/README.md), and [DeepSeek plugin](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/deepseek/README.md).
+- **Open custom protocols**: Connect any non-standard API via plugins. See the [plugin development guide (Chinese)](https://github.com/anbeime/skill/blob/main/docs/plugin-development-guide.md), [OpenAI-compatible plugin](https://github.com/anbeime/skill/blob/main/plugins/openai-compatible-bundle/README.md), and [DeepSeek plugin](https://github.com/anbeime/skill/blob/main/plugins/deepseek/README.md).
 
 ### Local AI (Edge Computing)
 
@@ -65,7 +42,7 @@ A simple, open-source [bilingual translation extension & userscript](https://git
 
 - **Smart & custom rules**: Automatically scans page content; visual element picker with draft editing, undo/redo, and highlighted translation range previews; rule subscriptions, sharing, and personal specialized glossaries.
 - **Settings & testing suites**: Global search in settings, prompt template management, service connectivity testing, glossary tests, and subtitle segmentation debugger.
-- **Multi-device sync**: Full configuration sync across devices via [KISS-Worker](https://github.com/fishjar/kiss-worker) (deployable on Cloudflare Workers or Docker), standard WebDAV, or GitHub Gist, with optional encrypted sync.
+- **Multi-device sync**: Full configuration sync across devices via [KISS-Worker](https://github.com/anbeime/kiss-worker) (deployable on Cloudflare Workers or Docker), standard WebDAV, or GitHub Gist, with optional encrypted sync.
 - **Default shortcuts** (additional extension commands such as screenshot translation, translation-only mode, and opening full settings can be bound in your browser's extension shortcuts page):
   - `Alt+Q`: Toggle webpage translation (extension global default)
   - `Alt+D`: Open standalone translation window (extension global default)
@@ -97,13 +74,13 @@ A simple, open-source [bilingual translation extension & userscript](https://git
 
 ### Browser Extensions
 
-- **Chrome**: [Chrome Web Store](https://chrome.google.com/webstore/detail/kiss-translator/bdiifdefkgmcblbcghdlonllpjhhjgof?hl=en) (Kiwi on Android, Orion on iOS)
-- **Edge**: [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/%E7%AE%80%E7%BA%A6%E7%BF%BB%E8%AF%91/jemckldkclkinpjighnoilpbldbdmmlh?hl=en)
-- **Firefox**: [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/kiss-translator/)
-- **Thunderbird**: [GitHub Releases (.xpi)](https://github.com/fishjar/kiss-translator/releases)
+- **Chrome**: [Chrome Web Store](https://github.com/anbeime/translate/releases) (Kiwi on Android, Orion on iOS)
+- **Edge**: [Edge Add-ons](https://github.com/anbeime/translate/releases)
+- **Firefox**: [Firefox Add-ons](https://github.com/anbeime/translate/releases)
+- **Thunderbird**: [GitHub Releases (.xpi)](https://github.com/anbeime/translate/releases)
 - **Safari**: Not yet supported (Mac / iOS planned)
 
-Under **Assets** on [GitHub Releases](https://github.com/fishjar/kiss-translator/releases), Chrome, Edge, and Firefox have full ZIPs and **Lite** ZIPs ending in `-lite.zip`. Lite omits the on-device model runtime and still supports online translation, OCR, and speech recognition. Local models require the full edition.
+Under **Assets** on [GitHub Releases](https://github.com/anbeime/translate/releases), Chrome, Edge, and Firefox have full ZIPs and **Lite** ZIPs ending in `-lite.zip`. Lite omits the on-device model runtime and still supports online translation, OCR, and speech recognition. Local models require the full edition.
 
 - **Chrome / Edge**: Extract the Lite ZIP, enable Developer mode on the extensions page, select **Load unpacked**, and choose the folder containing `manifest.json`.
 - **Firefox**: Open `about:debugging#/runtime/this-firefox`, select **Load Temporary Add-on**, and choose the Lite ZIP. Firefox removes temporarily loaded add-ons when it closes.
@@ -111,16 +88,16 @@ Under **Assets** on [GitHub Releases](https://github.com/fishjar/kiss-translator
 ### Userscripts
 
 - **Desktop (Chrome / Edge / Firefox)**: Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/), then click to install:
-  - [Direct Install Script (GitHub Pages)](https://fishjar.github.io/kiss-translator/kiss-translator.user.js)
-  - [Greasy Fork Page](https://greasyfork.org/zh-CN/scripts/472840-kiss-translator)
+  - [Direct Install Script (GitHub Pages)](https://skill.miyucaicai.cn/kiss-translator.user.js)
+  - [Greasy Fork Page](https://github.com/anbeime/translate/releases)
 - **iOS Safari**: Install the [Userscripts Safari](https://github.com/quoid/userscripts) extension, then click to install:
-  - [Direct Install iOS Script](https://fishjar.github.io/kiss-translator/kiss-translator-ios-safari.user.js)
+  - [Direct Install iOS Script](https://skill.miyucaicai.cn/kiss-translator-ios-safari.user.js)
 
 ## Associated Projects
 
-- **[kiss-translator-plugins](https://github.com/fishjar/kiss-translator-plugins)**: Official provider plugin repository, offering plugins for popular AI/translation services, templates, and plugin development guidelines.
-- **[KISS-Worker](https://github.com/fishjar/kiss-worker)**: Self-hosted data synchronization service supporting Cloudflare Workers serverless deployment or Docker self-hosting, ensuring data privacy and custom rule sharing.
-- **[kiss-rules](https://github.com/fishjar/kiss-rules)**: Community-maintained rule repository providing up-to-date website adaptation rules and a place to ask rule-related questions.
+- **[kiss-translator-plugins](https://github.com/anbeime/skill)**: Official provider plugin repository, offering plugins for popular AI/translation services, templates, and plugin development guidelines.
+- **[KISS-Worker](https://github.com/anbeime/kiss-worker)**: Self-hosted data synchronization service supporting Cloudflare Workers serverless deployment or Docker self-hosting, ensuring data privacy and custom rule sharing.
+- **[kiss-rules](https://github.com/anbeime/kiss-rules)**: Community-maintained rule repository providing up-to-date website adaptation rules and a place to ask rule-related questions.
 
 ## Frequently Asked Questions
 
@@ -147,7 +124,7 @@ Rules take effect according to the following hierarchy:
 ### What should I do if a service test fails?
 
 - **Verify connection info**: Double-check the protocol, API endpoint URL, API key, and model name. If the service or model does not support batch requests or streaming, turn those options off.
-- **Ollama local service**: The built-in Ollama adapter uses the OpenAI-compatible endpoint (ensure the path is correct, not the native `/api/chat` protocol); ensure the service is running and configure CORS (e.g. set environment variable `OLLAMA_ORIGINS=*`), see [Ollama connection troubleshooting #174](https://github.com/fishjar/kiss-translator/issues/174).
+- **Ollama local service**: The built-in Ollama adapter uses the OpenAI-compatible endpoint (ensure the path is correct, not the native `/api/chat` protocol); ensure the service is running and configure CORS (e.g. set environment variable `OLLAMA_ORIGINS=*`), see [Ollama connection troubleshooting #174](https://github.com/anbeime/translate/issues/174).
 - **External plugin services**: Grant permission in the **Provider plugins** page before testing. To modify protocols or payloads, adjust the plugin declarative rules or source code and upgrade the service instance.
 
 ### Why can't I find Local AI, File Translation, or Provider Plugins in settings?
@@ -160,7 +137,7 @@ Rules take effect according to the following hierarchy:
 
 - **Cross-origin permissions**: When a userscript sends network requests, you must grant permission for the target domain in your userscript manager prompt.
 - **Feature differences**: Provider plugins and Local AI are currently exclusive to browser extensions and are not supported in userscripts.
-- **Settings page**: You can directly access the online [Userscript settings page](https://fishjar.github.io/kiss-translator/options.html).
+- **Settings page**: You can directly access the online [Userscript settings page](https://skill.miyucaicai.cn/options.html).
 
 ## Future Plans
 
@@ -177,7 +154,7 @@ This is a side project with no strict timeline. Community contributions and pull
 - [ ] **Translation Agent**: In-house intelligent translation agent with deep linguistic context understanding and decision making.
 - [ ] **Modern Project Architecture**: Reorganize modules and refactor the codebase with a modern tech stack.
 
-If you are interested in any of these directions, feel free to discuss in [Issues](https://github.com/fishjar/kiss-translator/issues) or submit a PR!
+If you are interested in any of these directions, feel free to discuss in [Issues](https://github.com/anbeime/translate/issues) or submit a PR!
 
 ## Development Guidelines
 
@@ -189,7 +166,7 @@ If you are interested in any of these directions, feel free to discuss in [Issue
 
 ```sh
 # 1. Clone the repository and switch to the dev branch
-git clone https://github.com/fishjar/kiss-translator.git
+git clone https://github.com/anbeime/translate.git
 cd kiss-translator
 git checkout dev # Submitting PRs to the dev branch is recommended
 
@@ -212,16 +189,16 @@ pnpm build             # Full build for all target platforms
 3. Click **Load unpacked** and select the `build/chrome` directory from the project root.
 4. After making code changes, re-run `pnpm build:chrome` and click the reload icon on the extension card.
 
-For plugin development, please read the [Plugin Development Guide (Chinese)](https://github.com/fishjar/kiss-translator-plugins/blob/main/docs/plugin-development-guide.md) and refer to the [OpenAI-compatible plugin](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/openai-compatible-bundle/README.md) or [DeepSeek plugin](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/deepseek/README.md).
+For plugin development, please read the [Plugin Development Guide (Chinese)](https://github.com/anbeime/skill/blob/main/docs/plugin-development-guide.md) and refer to the [OpenAI-compatible plugin](https://github.com/anbeime/skill/blob/main/plugins/openai-compatible-bundle/README.md) or [DeepSeek plugin](https://github.com/anbeime/skill/blob/main/plugins/deepseek/README.md).
 
 To trigger translation actions from external webpage scripts, bookmarklets, or mouse gesture extensions, see [Developer Guide - External Event Trigger API](docs/DEVELOPER.md#7-外部事件触发接口).
 
 ## Community
 
-- Join our [Telegram Group](https://t.me/+RRCu_4oNwrM2NmFl)
+- Join our [GitHub Discussions community](https://github.com/anbeime/translate/discussions)
 
 ## Appreciation
 
-If you find KISS Translator helpful, donations and sponsorship are warmly appreciated to support continuous maintenance!
+If you find ZhiYi Translate helpful, donations and sponsorship are warmly appreciated to support continuous maintenance!
 
-![appreciate](https://github.com/fishjar/kiss-translator/assets/1157624/ebaecabe-2934-4172-8085-af236f5ee399)
+![appreciate](https://raw.githubusercontent.com/anbeime/translate/main/public/images/wechat-qr.jpg)

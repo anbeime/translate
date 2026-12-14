@@ -1,35 +1,15 @@
-# KISS Translator 심플 번역
+# ZhiYi Translate 심플 번역
 
 [English](README.en.md) | [中文](README.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
-[![GitHub Release](https://img.shields.io/github/v/release/fishjar/kiss-translator?color=blue)](https://github.com/fishjar/kiss-translator/releases)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-green.svg)](https://github.com/fishjar/kiss-translator/blob/master/LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/fishjar/kiss-translator/pulls)
+[![GitHub Release](https://img.shields.io/github/v/release/anbeime/translate?color=blue)](https://github.com/anbeime/translate/releases)
+[![License: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-green.svg)](https://github.com/anbeime/translate/blob/master/LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/anbeime/translate/pulls)
 
-심플하고 오픈 소스인 [이중 언어 대조 번역 확장 프로그램 & 유저 스크립트](https://github.com/fishjar/kiss-translator)입니다.
-
-[kiss-translator.webm](https://github.com/fishjar/kiss-translator/assets/1157624/f7ba8a5c-e4a8-4d5a-823a-5c5c67a0a47f)
+심플하고 오픈 소스인 [이중 언어 대조 번역 확장 프로그램 & 유저 스크립트](https://github.com/anbeime/translate)입니다.
 
 ## 본 프로젝트를 후원해 주시는 스폰서에 감사드립니다
 
-<table>
-  <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/8c5f141d-9d13-46b0-832f-f6884db4e5d5" width="600" /></td>
-    <td>
-      <a href="https://go.apimart.ai/gh-gotranslatorrr" target="_blank">
-        <b>APIMart</b>는 AI 이미지 및 비디오 생성에 특화된 저비용 API 플랫폼입니다. GPT-Image-2는 장당 $0.006부터 시작하여 1달러로 160장 이상의 이미지를 생성할 수 있습니다. 이미지와 비디오를 하나의 비동기 API로 처리하며, 작업 제출 후 ID 획득 및 콜백으로 결과를 받아볼 수 있습니다. 수만 장 배치 처리에도 타임아웃이 없으며 코드 변경 없이 모델을 교체할 수 있습니다. 종량제 과금 방식 및 월 구독료 없음, 해당 링크를 통해 가입 후 바로 이용하실 수 있습니다.
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://platform.ephone.ai/logo-e.png" width="96" /></td>
-    <td>
-      <a href="https://platform.ephone.ai/" target="_blank">
-        <b>ePhone AI</b>는 개발자를 위한 AI 모델 API 중계 및 통합 플랫폼으로, OpenAI, Claude, Gemini, DeepSeek, GLM 등 다양한 대형 모델을 지원합니다.
-      </a>
-    </td>
-  </tr>
-</table>
 
 ## 기능 개요
 
@@ -46,7 +26,7 @@
 - **풍부한 내장 서비스**: Google, Microsoft, Baidu, Tencent, Volcengine, Yandex, DeepL/DeepLX, Qwen-MT 등 전통적인 번역 서비스는 물론 OpenAI, Gemini, Claude, Ollama, DeepSeek, SiliconFlow, AliyunBailian, OpenRouter, OrcaRouter, Requesty, AzureAI, CloudflareAI 등의 주요 AI 서비스, Chrome 브라우저 내장 AI, 로컬 AI를 지원합니다.
 - **기능별 자유로운 서비스 할당**: 텍스트 번역, 사전 검색, 자막 분할, OCR 문자 인식, 음성 합성 등 기능별로 독립된 서비스와 모델 파라미터를 설정할 수 있습니다. 모델 사양에 따라 일괄 배치 번역, 스트리밍 출력, 대화 문맥 기억, AI 전문 용어집, 추론(Reasoning) 설정을 지원합니다.
 - **인터페이스 플러그인 생태계**: 공식 및 외부 플러그인을 별도 목록에서 선택하고 클릭하여 온라인으로 설치할 수 있습니다. ZIP, 로컬 폴더, GitHub 저장소 루트 URL, HTTPS 링크로 가져올 수도 있습니다. 요청은 선언된 네트워크 범위로 제한되며 수동 업데이트와 저장된 서비스 인스턴스 업그레이드를 지원합니다.
-- **개방형 커스텀 프로토콜**: 비표준 API도 플러그인을 통해 연동할 수 있습니다. 자세한 내용은 [플러그인 개발 가이드(중국어)](https://github.com/fishjar/kiss-translator-plugins/blob/main/docs/plugin-development-guide.md), [OpenAI 호환 플러그인](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/openai-compatible-bundle/README.md), [DeepSeek 플러그인](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/deepseek/README.md)를 참고하세요.
+- **개방형 커스텀 프로토콜**: 비표준 API도 플러그인을 통해 연동할 수 있습니다. 자세한 내용은 [플러그인 개발 가이드(중국어)](https://github.com/anbeime/skill/blob/main/docs/plugin-development-guide.md), [OpenAI 호환 플러그인](https://github.com/anbeime/skill/blob/main/plugins/openai-compatible-bundle/README.md), [DeepSeek 플러그인](https://github.com/anbeime/skill/blob/main/plugins/deepseek/README.md)를 참고하세요.
 
 ### 로컬 AI (엣지 컴퓨팅)
 
@@ -65,7 +45,7 @@
 
 - **스마트 감지 및 사용자 정의 규칙**: 웹페이지 콘텐츠 자동 인식 스캔을 지원합니다. 시각적 요소 선택기, 초안 편집, 실행 취소/다시 실행, 번역 범위 하이라이트 미리보기, 규칙 구독, 공유, 맞춤형 전문 용어집을 제공합니다.
 - **설정 관리 및 테스트 도구**: 설정 전체 검색, 시스템 프롬프트 템플릿 관리, 서비스 연결 테스트 도구, 용어집 및 자막 분할 디버깅 도구를 제공합니다.
-- **다중 기기 데이터 동기화**: [KISS-Worker](https://github.com/fishjar/kiss-worker)(Cloudflare Workers 또는 Docker 기반 자체 호스팅), 표준 WebDAV 프로토콜 또는 GitHub Gist를 통해 모든 설정을 기기 간에 동기화할 수 있으며 데이터 암호화 동기화를 지원합니다.
+- **다중 기기 데이터 동기화**: [KISS-Worker](https://github.com/anbeime/kiss-worker)(Cloudflare Workers 또는 Docker 기반 자체 호스팅), 표준 WebDAV 프로토콜 또는 GitHub Gist를 통해 모든 설정을 기기 간에 동기화할 수 있으며 데이터 암호화 동기화를 지원합니다.
 - **기본 단축키**(스크린샷 번역, 번역문만 표시, 전체 설정 열기 등 추가 확장 명령은 브라우저 확장 단축키 설정에서 지정 가능):
   - `Alt+Q`: 웹페이지 번역 시작 / 전환 (확장 전역 기본값)
   - `Alt+D`: 독립 번역 창 열기 (확장 전역 기본값)
@@ -97,13 +77,13 @@
 
 ### 브라우저 확장 프로그램
 
-- **Chrome**: [Chrome 웹 스토어 설치](https://chrome.google.com/webstore/detail/kiss-translator/bdiifdefkgmcblbcghdlonllpjhhjgof?hl=ko) (Android는 Kiwi Browser, iOS는 Orion Browser 지원)
-- **Edge**: [Edge 추가 기능 설치](https://microsoftedge.microsoft.com/addons/detail/%E7%AE%80%E7%BA%A6%E7%BF%BB%E8%AF%91/jemckldkclkinpjighnoilpbldbdmmlh?hl=ko)
-- **Firefox**: [Firefox 부가 기능 설치](https://addons.mozilla.org/ko/firefox/addon/kiss-translator/)
-- **Thunderbird**: [GitHub Releases (.xpi)](https://github.com/fishjar/kiss-translator/releases)
+- **Chrome**: [Chrome 웹 스토어 설치](https://github.com/anbeime/translate/releases) (Android는 Kiwi Browser, iOS는 Orion Browser 지원)
+- **Edge**: [Edge 추가 기능 설치](https://github.com/anbeime/translate/releases)
+- **Firefox**: [Firefox 부가 기능 설치](https://github.com/anbeime/translate/releases)
+- **Thunderbird**: [GitHub Releases (.xpi)](https://github.com/anbeime/translate/releases)
 - **Safari**: 아직 지원되지 않음 (Mac / iOS 계획 중)
 
-[GitHub Releases](https://github.com/fishjar/kiss-translator/releases)의 **Assets**에서 Chrome, Edge, Firefox용 전체 버전 ZIP과 파일 이름이 `-lite.zip`으로 끝나는 **Lite** 버전 ZIP을 받을 수 있습니다. Lite 버전은 기기 내 모델 실행 환경을 제외하며, 온라인 번역, OCR, 음성 인식은 계속 지원합니다. 로컬 모델을 사용하려면 전체 버전이 필요합니다.
+[GitHub Releases](https://github.com/anbeime/translate/releases)의 **Assets**에서 Chrome, Edge, Firefox용 전체 버전 ZIP과 파일 이름이 `-lite.zip`으로 끝나는 **Lite** 버전 ZIP을 받을 수 있습니다. Lite 버전은 기기 내 모델 실행 환경을 제외하며, 온라인 번역, OCR, 음성 인식은 계속 지원합니다. 로컬 모델을 사용하려면 전체 버전이 필요합니다.
 
 - **Chrome / Edge**: Lite ZIP의 압축을 풀고 확장 프로그램 관리 페이지에서 개발자 모드를 켭니다. 압축 해제된 확장 프로그램을 로드하는 옵션을 선택한 뒤 `manifest.json`이 있는 폴더를 지정합니다.
 - **Firefox**: `about:debugging#/runtime/this-firefox`에서 **임시 부가 기능 로드**를 선택하고 Lite ZIP을 지정합니다. Firefox를 종료하면 임시로 불러온 부가 기능이 제거됩니다.
@@ -111,16 +91,16 @@
 ### 유저 스크립트
 
 - **데스크톱 (Chrome / Edge / Firefox)**: [Tampermonkey](https://www.tampermonkey.net/) 또는 [Violentmonkey](https://violentmonkey.github.io/) 설치 후 아래 링크를 클릭하여 설치:
-  - [스크립트 직접 설치 (GitHub Pages)](https://fishjar.github.io/kiss-translator/kiss-translator.user.js)
-  - [Greasy Fork 스크립트 페이지](https://greasyfork.org/zh-CN/scripts/472840-kiss-translator)
+  - [스크립트 직접 설치 (GitHub Pages)](https://skill.miyucaicai.cn/kiss-translator.user.js)
+  - [Greasy Fork 스크립트 페이지](https://github.com/anbeime/translate/releases)
 - **iOS Safari**: [Userscripts Safari](https://github.com/quoid/userscripts) 확장 프로그램 설치 후 아래 링크를 클릭하여 설치:
-  - [iOS 전용 스크립트 직접 설치](https://fishjar.github.io/kiss-translator/kiss-translator-ios-safari.user.js)
+  - [iOS 전용 스크립트 직접 설치](https://skill.miyucaicai.cn/kiss-translator-ios-safari.user.js)
 
 ## 관련 프로젝트
 
-- **[kiss-translator-plugins](https://github.com/fishjar/kiss-translator-plugins)**: 공식 API 플러그인 생태계 저장소로, 주요 AI 및 번역 서비스 플러그인, 템플릿, 개발 가이드를 제공합니다.
-- **[KISS-Worker](https://github.com/fishjar/kiss-worker)**: 자체 호스팅 데이터 동기화 서비스로, Cloudflare Workers 서버리스 배포 또는 Docker 배포를 지원하여 데이터 프라이버시 보호와 개인 규칙 공유가 가능합니다.
-- **[kiss-rules](https://github.com/fishjar/kiss-rules)**: 커뮤니티에서 유지 관리하는 구독 규칙 저장소로, 최신 웹사이트 적응 규칙을 제공하며 규칙 작성에 대한 도움을 주고받을 수 있습니다.
+- **[kiss-translator-plugins](https://github.com/anbeime/skill)**: 공식 API 플러그인 생태계 저장소로, 주요 AI 및 번역 서비스 플러그인, 템플릿, 개발 가이드를 제공합니다.
+- **[KISS-Worker](https://github.com/anbeime/kiss-worker)**: 자체 호스팅 데이터 동기화 서비스로, Cloudflare Workers 서버리스 배포 또는 Docker 배포를 지원하여 데이터 프라이버시 보호와 개인 규칙 공유가 가능합니다.
+- **[kiss-rules](https://github.com/anbeime/kiss-rules)**: 커뮤니티에서 유지 관리하는 구독 규칙 저장소로, 최신 웹사이트 적응 규칙을 제공하며 규칙 작성에 대한 도움을 주고받을 수 있습니다.
 
 ## 자주 묻는 질문
 
@@ -147,7 +127,7 @@
 ### 서비스 연결 테스트가 실패하면 어떻게 하나요?
 
 - **접속 정보 확인**: 프로토콜, API 주소 URL, API 키, 모델명이 일치하는지 다시 확인하세요. 서비스나 모델이 일괄 배치 요청이나 스트리밍을 지원하지 않는 경우 해당 옵션을 끄세요.
-- **Ollama 로컬 서비스**: 내장 Ollama 어댑터는 OpenAI 호환 프로토콜을 사용합니다(`/api/chat` 네이티브 프로토콜 아님). 로컬 서버 구동 상태 및 CORS 설정(예: 환경변수 `OLLAMA_ORIGINS=*` 설정)을 확인하세요. 자세한 내용은 [Ollama 연결 문제 #174](https://github.com/fishjar/kiss-translator/issues/174)를 참고하세요.
+- **Ollama 로컬 서비스**: 내장 Ollama 어댑터는 OpenAI 호환 프로토콜을 사용합니다(`/api/chat` 네이티브 프로토콜 아님). 로컬 서버 구동 상태 및 CORS 설정(예: 환경변수 `OLLAMA_ORIGINS=*` 설정)을 확인하세요. 자세한 내용은 [Ollama 연결 문제 #174](https://github.com/anbeime/translate/issues/174)를 참고하세요.
 - **외부 플러그인 서비스**: 테스트 전에 **인터페이스 플러그인** 메뉴에서 권한이 승인되었는지 확인하세요. 프로토콜이나 요청 본문을 수정하려면 플러그인 선언 규칙 또는 소스 코드를 수정하고 인스턴스를 업그레이드하세요.
 
 ### 설정에서 로컬 AI, 파일 번역, 플러그인 메뉴가 보이지 않는 이유는 무엇인가요?
@@ -160,7 +140,7 @@
 
 - **교차 출처(CORS) 권한**: 유저 스크립트가 네트워크 요청을 보낼 때 스크립트 관리자 알림 창에서 해당 도메인에 대한 접근을 허용해야 합니다.
 - **기능 제한**: 인터페이스 플러그인과 로컬 AI는 브라우저 확장 프로그램 전용 기능이며, 유저 스크립트에서는 지원되지 않습니다.
-- **설정 페이지**: 온라인 [유저 스크립트 설정 페이지](https://fishjar.github.io/kiss-translator/options.html)에 직접 접속하여 설정할 수 있습니다.
+- **설정 페이지**: 온라인 [유저 스크립트 설정 페이지](https://skill.miyucaicai.cn/options.html)에 직접 접속하여 설정할 수 있습니다.
 
 ## 향후 계획
 
@@ -177,7 +157,7 @@
 - [ ] **번역 Agent**: 심층적인 언어 문맥 이해 및 의사결정을 수행하는 자체 지능형 번역 Agent를 개발합니다.
 - [ ] **현대적 아키텍처 리팩토링**: 기능 모듈을 재구성하고 최신 기술 스택으로 프로젝트를 리팩토링합니다.
 
-위 방향에 관심이 있으시다면 언제든지 [Issues](https://github.com/fishjar/kiss-translator/issues)에서 토론하거나 PR을 제출해 주세요!
+위 방향에 관심이 있으시다면 언제든지 [Issues](https://github.com/anbeime/translate/issues)에서 토론하거나 PR을 제출해 주세요!
 
 ## 개발 가이드
 
@@ -189,7 +169,7 @@
 
 ```sh
 # 1. 저장소 복제 및 dev 브랜치로 전환
-git clone https://github.com/fishjar/kiss-translator.git
+git clone https://github.com/anbeime/translate.git
 cd kiss-translator
 git checkout dev # PR 제출 시 dev 브랜치 권장
 
@@ -212,16 +192,16 @@ pnpm build             # 모든 플랫폼 대상 전체 빌드
 3. **'압축해제된 확장 프로그램을 로드합니다'** 버튼을 클릭하고 프로젝트 루트의 `build/chrome` 폴더를 선택합니다.
 4. 코드 수정 후 `pnpm build:chrome` 명령을 다시 실행한 다음, 확장 프로그램 관리 페이지에서 새로고침 아이콘을 클릭하면 변경사항이 반영됩니다.
 
-플러그인 개발은 [플러그인 개발 가이드(중국어)](https://github.com/fishjar/kiss-translator-plugins/blob/main/docs/plugin-development-guide.md)를 읽어보시고 [OpenAI 호환 플러그인](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/openai-compatible-bundle/README.md) 또는 [DeepSeek 플러그인](https://github.com/fishjar/kiss-translator-plugins/blob/main/plugins/deepseek/README.md)를 참고하세요.
+플러그인 개발은 [플러그인 개발 가이드(중국어)](https://github.com/anbeime/skill/blob/main/docs/plugin-development-guide.md)를 읽어보시고 [OpenAI 호환 플러그인](https://github.com/anbeime/skill/blob/main/plugins/openai-compatible-bundle/README.md) 또는 [DeepSeek 플러그인](https://github.com/anbeime/skill/blob/main/plugins/deepseek/README.md)를 참고하세요.
 
 외부 웹페이지 스크립트, 북마클릿 또는 마우스 제스처 확장 프로그램에서 번역을 트리거하는 방법은 [개발자 가이드 - 외부 이벤트 트리거 API](docs/DEVELOPER.md#7-外部事件触发接口)를 참고하세요.
 
 ## 커뮤니티
 
-- [Telegram 그룹](https://t.me/+RRCu_4oNwrM2NmFl) 참여
+- [GitHub Discussions](https://github.com/anbeime/translate/discussions) 참여
 
 ## 후원
 
-KISS Translator가 도움이 되셨다면 지속적인 개발과 유지보수를 위해 후원해 주시면 감사하겠습니다!
+ZhiYi Translate가 도움이 되셨다면 지속적인 개발과 유지보수를 위해 후원해 주시면 감사하겠습니다!
 
-![appreciate](https://github.com/fishjar/kiss-translator/assets/1157624/ebaecabe-2934-4172-8085-af236f5ee399)
+![appreciate](https://raw.githubusercontent.com/anbeime/translate/main/public/images/wechat-qr.jpg)

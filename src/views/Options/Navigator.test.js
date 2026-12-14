@@ -321,7 +321,8 @@ test("groups concrete Chinese settings below their navigation category and links
     I18N.options_no_results.zh
   );
   search("  ");
-  expect(container.querySelectorAll(".kt-options-nav__link")).toHaveLength(17);
+  // 知易自建版新增了「知易知识库」入口，导航项总数由 17 增至 18。
+  expect(container.querySelectorAll(".kt-options-nav__link")).toHaveLength(18);
   expect(
     container.querySelectorAll('.kt-options-nav__link[href="/image-translate"]')
   ).toHaveLength(1);
@@ -377,7 +378,7 @@ test("shows clear while text is present, including after blur, and clears its ta
   expect(container.querySelector(".kt-options-search__clear")).toBe(clear);
   act(() => clear.click());
   expect(input.value).toBe("");
-  expect(container.querySelectorAll(".kt-options-nav__link")).toHaveLength(17);
+  expect(container.querySelectorAll(".kt-options-nav__link")).toHaveLength(18);
   expect(
     container.querySelectorAll('.kt-options-nav__link[href="/image-translate"]')
   ).toHaveLength(1);
@@ -407,7 +408,7 @@ test("terminology tables belong to the data group between sync and favorite word
     .closest("section");
   expect(
     [...section.querySelectorAll("a")].map((link) => link.getAttribute("href"))
-  ).toEqual(["/sync", "/terms", "/words"]);
+  ).toEqual(["/sync", "/terms", "/words", "/zhiyi"]);
   act(() => root.unmount());
 });
 
