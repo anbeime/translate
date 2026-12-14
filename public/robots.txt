@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://skill.miyucaicai.cn/sitemap.xml
+Sitemap: https://translate.miyucaicai.cn/sitemap.xml

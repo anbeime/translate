@@ -96,10 +96,10 @@
 ### 油猴脚本
 
 - **桌面端（Chrome / Edge / Firefox）**：安装 [Tampermonkey](https://www.tampermonkey.net/) 或 [Violentmonkey](https://violentmonkey.github.io/) 后点击安装：
-  - [直接安装脚本（GitHub Pages）](https://skill.miyucaicai.cn/kiss-translator.user.js)
+  - [直接安装脚本（GitHub Pages）](https://translate.miyucaicai.cn/kiss-translator.user.js)
   - [Greasy Fork 脚本主页](https://github.com/anbeime/translate/releases)
 - **iOS Safari**：安装 [Userscripts Safari](https://github.com/quoid/userscripts) 扩展后点击安装：
-  - [直接安装 iOS 专用脚本](https://skill.miyucaicai.cn/kiss-translator-ios-safari.user.js)
+  - [直接安装 iOS 专用脚本](https://translate.miyucaicai.cn/kiss-translator-ios-safari.user.js)
 
 ## 关联项目
 
@@ -145,7 +145,7 @@
 
 - **跨域授权**：油猴脚本发起网络请求时，必须在脚本管理器弹窗中允许对应域名的访问权限。
 - **功能差异**：接口插件与本地 AI 目前仅限浏览器扩展使用，油猴脚本暂不支持。
-- **设置页面**：可随时直接访问在线版 [油猴脚本设置页面](https://skill.miyucaicai.cn/options.html)。
+- **设置页面**：可随时直接访问在线版 [油猴脚本设置页面](https://translate.miyucaicai.cn/options.html)。
 
 ## 未来规划
 

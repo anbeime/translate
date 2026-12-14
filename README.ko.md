@@ -91,10 +91,10 @@
 ### 유저 스크립트
 
 - **데스크톱 (Chrome / Edge / Firefox)**: [Tampermonkey](https://www.tampermonkey.net/) 또는 [Violentmonkey](https://violentmonkey.github.io/) 설치 후 아래 링크를 클릭하여 설치:
-  - [스크립트 직접 설치 (GitHub Pages)](https://skill.miyucaicai.cn/kiss-translator.user.js)
+  - [스크립트 직접 설치 (GitHub Pages)](https://translate.miyucaicai.cn/kiss-translator.user.js)
   - [Greasy Fork 스크립트 페이지](https://github.com/anbeime/translate/releases)
 - **iOS Safari**: [Userscripts Safari](https://github.com/quoid/userscripts) 확장 프로그램 설치 후 아래 링크를 클릭하여 설치:
-  - [iOS 전용 스크립트 직접 설치](https://skill.miyucaicai.cn/kiss-translator-ios-safari.user.js)
+  - [iOS 전용 스크립트 직접 설치](https://translate.miyucaicai.cn/kiss-translator-ios-safari.user.js)
 
 ## 관련 프로젝트
 
@@ -140,7 +140,7 @@
 
 - **교차 출처(CORS) 권한**: 유저 스크립트가 네트워크 요청을 보낼 때 스크립트 관리자 알림 창에서 해당 도메인에 대한 접근을 허용해야 합니다.
 - **기능 제한**: 인터페이스 플러그인과 로컬 AI는 브라우저 확장 프로그램 전용 기능이며, 유저 스크립트에서는 지원되지 않습니다.
-- **설정 페이지**: 온라인 [유저 스크립트 설정 페이지](https://skill.miyucaicai.cn/options.html)에 직접 접속하여 설정할 수 있습니다.
+- **설정 페이지**: 온라인 [유저 스크립트 설정 페이지](https://translate.miyucaicai.cn/options.html)에 직접 접속하여 설정할 수 있습니다.
 
 ## 향후 계획
 

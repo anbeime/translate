@@ -16,6 +16,13 @@
 /build
 /.local-ai-build/
 
+# 部署产物目录：这些是 build/web 的拷贝，由 deploy-web.bat 单独推到
+# gh-pages 分支，不随源码提交（产物体积 19 MB，且每次构建哈希都变）。
+/_gh_pages/
+/_vercel_dist/
+/_deploy_upload/
+/_deploy_sim/
+
 # misc
 .DS_Store
 .env.local

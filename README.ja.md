@@ -91,10 +91,10 @@
 ### ユーザースクリプト
 
 - **デスクトップ（Chrome / Edge / Firefox）**：[Tampermonkey](https://www.tampermonkey.net/) または [Violentmonkey](https://violentmonkey.github.io/) を導入後、以下からインストール：
-  - [直接インストール（GitHub Pages）](https://skill.miyucaicai.cn/kiss-translator.user.js)
+  - [直接インストール（GitHub Pages）](https://translate.miyucaicai.cn/kiss-translator.user.js)
   - [Greasy Fork スクリプトページ](https://github.com/anbeime/translate/releases)
 - **iOS Safari**：[Userscripts Safari](https://github.com/quoid/userscripts) 拡張機能を導入後、以下からインストール：
-  - [iOS 向けスクリプトを直接インストール](https://skill.miyucaicai.cn/kiss-translator-ios-safari.user.js)
+  - [iOS 向けスクリプトを直接インストール](https://translate.miyucaicai.cn/kiss-translator-ios-safari.user.js)
 
 ## 関連プロジェクト
 
@@ -140,7 +140,7 @@
 
 - **クロスオリジン許可**：スクリプトマネージャーのダイアログで対象ドメインへの通信を許可する必要があります。
 - **機能の制限**：API プラグインおよびローカル AI はブラウザ拡張機能専用であり、ユーザースクリプトではサポートされていません。
-- **設定画面**：オンライン版の [ユーザースクリプト設定ページ](https://skill.miyucaicai.cn/options.html) に直接アクセスして設定できます。
+- **設定画面**：オンライン版の [ユーザースクリプト設定ページ](https://translate.miyucaicai.cn/options.html) に直接アクセスして設定できます。
 
 ## 今後の予定
 

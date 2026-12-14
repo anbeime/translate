@@ -469,7 +469,7 @@ test("scene patches merge with the latest value inside the storage transaction",
 test("production bridge allows local and online pages but rejects other origins and paths", () => {
   process.env.REACT_APP_FILE_BRIDGE_DEV = "false";
   // 知易自建版：白名单已收敛为自有站点（见 src/config/fileTranslationSites.json）。
-  for (const base of ["https://skill.miyucaicai.cn"]) {
+  for (const base of ["https://translate.miyucaicai.cn"]) {
     for (const suffix of ["", ".html"]) {
       const url = `${base}/file-translate${suffix}`;
       expect(isFileBridgePage(url)).toBe(true);
@@ -487,7 +487,7 @@ test("production bridge allows local and online pages but rejects other origins 
   }
   expect(
     isFileBridgePage(
-      "https://skill.miyucaicai.cn/file-translate.html?test=1"
+      "https://translate.miyucaicai.cn/file-translate.html?test=1"
     )
   ).toBe(true);
   expect(isFileBridgePage("http://localhost:3000/file-translate.html")).toBe(
@@ -503,9 +503,9 @@ test("production bridge allows local and online pages but rejects other origins 
     "http://localhost:3000/file-translate.html/other",
     "http://localhost.evil.com:3000/file-translate.html",
     // 上游域名已移出白名单，且子域仿冒也必须拒绝
-    "https://skill.miyucaicai.cn/other/file-translate.html",
-    "https://skill.miyucaicai.cn.evil.com/file-translate.html",
-    "https://sub.skill.miyucaicai.cn/file-translate.html",
+    "https://translate.miyucaicai.cn/other/file-translate.html",
+    "https://translate.miyucaicai.cn.evil.com/file-translate.html",
+    "https://sub.translate.miyucaicai.cn/file-translate.html",
     "https://kiss-translator.rayjar.com/file-translate.html",
   ])
     expect(isFileBridgePage(url)).toBe(false);

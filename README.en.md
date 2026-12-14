@@ -88,10 +88,10 @@ Under **Assets** on [GitHub Releases](https://github.com/anbeime/translate/relea
 ### Userscripts
 
 - **Desktop (Chrome / Edge / Firefox)**: Install [Tampermonkey](https://www.tampermonkey.net/) or [Violentmonkey](https://violentmonkey.github.io/), then click to install:
-  - [Direct Install Script (GitHub Pages)](https://skill.miyucaicai.cn/kiss-translator.user.js)
+  - [Direct Install Script (GitHub Pages)](https://translate.miyucaicai.cn/kiss-translator.user.js)
   - [Greasy Fork Page](https://github.com/anbeime/translate/releases)
 - **iOS Safari**: Install the [Userscripts Safari](https://github.com/quoid/userscripts) extension, then click to install:
-  - [Direct Install iOS Script](https://skill.miyucaicai.cn/kiss-translator-ios-safari.user.js)
+  - [Direct Install iOS Script](https://translate.miyucaicai.cn/kiss-translator-ios-safari.user.js)
 
 ## Associated Projects
 
@@ -137,7 +137,7 @@ Rules take effect according to the following hierarchy:
 
 - **Cross-origin permissions**: When a userscript sends network requests, you must grant permission for the target domain in your userscript manager prompt.
 - **Feature differences**: Provider plugins and Local AI are currently exclusive to browser extensions and are not supported in userscripts.
-- **Settings page**: You can directly access the online [Userscript settings page](https://skill.miyucaicai.cn/options.html).
+- **Settings page**: You can directly access the online [Userscript settings page](https://translate.miyucaicai.cn/options.html).
 
 ## Future Plans
 
