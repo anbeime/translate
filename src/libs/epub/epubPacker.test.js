@@ -122,8 +122,8 @@ describe("epubPacker 测试套件", () => {
     // 校验文本居中
     expect(footerZh).not.toContain('align="center"');
     expect(footerZh).toContain("text-align: center !important");
-    expect(footerZh).toContain("KISS Translator");
-    expect(footerZh).toContain("https://github.com/fishjar/kiss-translator");
+    expect(footerZh).toContain("ZhiYi Translate");
+    expect(footerZh).toContain("https://github.com/anbeime/translate");
 
     // 校验左右短线分隔符与纯文本容器
     expect(footerZh).toContain("kt-epub-footer-line");

@@ -65,8 +65,8 @@ export const DEFAULT_EPUB_BILINGUAL_CSS = `
 }
 `;
 
-export const EPUB_FOOTER_LINK = "https://github.com/fishjar/kiss-translator";
-export const EPUB_FOOTER_BRAND_HTML = `<a href="${EPUB_FOOTER_LINK}">KISS Translator</a>`;
+export const EPUB_FOOTER_LINK = "https://github.com/anbeime/translate";
+export const EPUB_FOOTER_BRAND_HTML = `<a href="${EPUB_FOOTER_LINK}">ZhiYi Translate</a>`;
 
 /**
  * 将传入的语言代码解析为字典中的 UI 语言 key

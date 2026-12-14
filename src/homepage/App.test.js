@@ -85,15 +85,14 @@ describe("homepage video showcase", () => {
     const scriptCode = scriptMatch[1];
 
     // 场景 1：自定义域名深层路径 /missing/deep
+    // 注意：路径中不能含 "translate"（仓库名），否则会被判定为 Pages 子路径部署。
     document.body.innerHTML = `
       <a id="home-link" href="/">返回主页 / Home</a>
       <a id="options-link" href="/options.html">脚本设置 / Settings</a>
       <a id="file-link" href="/file-translate.html">文件翻译 / File Translate</a>
     `;
     delete window.location;
-    window.location = new URL(
-      "https://kiss-translator.rayjar.com/missing/deep"
-    );
+    window.location = new URL("https://example.com/missing/deep");
 
     new Function(scriptCode)();
 
@@ -105,7 +104,10 @@ describe("homepage video showcase", () => {
       "/file-translate.html"
     );
 
-    // 场景 2：GitHub Pages 子路径部署 /kiss-translator/missing/deep
+    // 场景 2：GitHub Pages 子路径部署 /translate/missing/deep
+    // 注意：这里必须用 github.io/<repo>/ 形式的子路径域名，
+    // 不能换成 github.com/<org>/<repo>——后者会被 404.html 的脚本
+    // 判定为非 Pages 部署，导致子路径前缀推断失效（本用例即验证该推断）。
     document.body.innerHTML = `
       <a id="home-link" href="/">返回主页 / Home</a>
       <a id="options-link" href="/options.html">脚本设置 / Settings</a>
@@ -113,19 +115,19 @@ describe("homepage video showcase", () => {
     `;
     delete window.location;
     window.location = new URL(
-      "https://fishjar.github.io/kiss-translator/missing/deep"
+      "https://anbeime.github.io/translate/missing/deep"
     );
 
     new Function(scriptCode)();
 
     expect(document.getElementById("home-link").getAttribute("href")).toBe(
-      "/kiss-translator/"
+      "/translate/"
     );
     expect(document.getElementById("options-link").getAttribute("href")).toBe(
-      "/kiss-translator/options.html"
+      "/translate/options.html"
     );
     expect(document.getElementById("file-link").getAttribute("href")).toBe(
-      "/kiss-translator/file-translate.html"
+      "/translate/file-translate.html"
     );
   });
 });

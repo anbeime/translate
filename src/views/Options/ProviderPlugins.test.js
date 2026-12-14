@@ -247,7 +247,7 @@ test("old local examples merge into the official list and explicit updates retai
     ...pack("1.2.2", old.id),
     source: {
       kind: "zip",
-      url: "https://raw.githubusercontent.com/fishjar/kiss-translator-plugins/dist/deepseek/1.2.2.zip",
+      url: "https://raw.githubusercontent.com/anbeime/skill/dist/deepseek/1.2.2.zip",
       archiveSha256: "a".repeat(64),
     },
   };

@@ -1,6 +1,25 @@
 import { EVENT_FAVORITE_WORD_CHANGE, STOKEY_WORDS } from "../config";
 import { getWordsWithDefault, saveEdit } from "../libs/storage";
 
+/**
+ * 当前字幕上下文（视频 ID / 标题 / 时间点）。
+ *
+ * 由字幕视图在渲染时写入，供「回流到知易」构造溯源 URL 使用。
+ * 放在模块作用域而非 storage：它只在本页面会话内有效，
+ * 且每次字幕更新都会覆盖，不需要持久化。
+ */
+let subtitleContext = null;
+
+/** 记录当前字幕上下文。传 null 清空（例如离开视频页）。 */
+export function setSubtitleContext(ctx) {
+  subtitleContext = ctx && ctx.videoId ? { ...ctx } : null;
+}
+
+/** 读取当前字幕上下文。 */
+export function getSubtitleContext() {
+  return subtitleContext;
+}
+
 function createWordData({ phonetic, definition, examples }) {
   const wordData = {
     createdAt: Date.now(),

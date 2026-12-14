@@ -2184,7 +2184,7 @@ describe("FileTranslatePage (M2 UI)", () => {
 
     // 验证 Logo 链接指向主页
     const expectedHomepage =
-      process.env.REACT_APP_SITEURL || "https://kiss-translator.rayjar.com";
+      process.env.REACT_APP_SITEURL || "https://github.com/anbeime/translate";
     const logoLink = container.querySelector(`a[href="${expectedHomepage}"]`);
     expect(logoLink).not.toBeNull();
     expect(logoLink.getAttribute("target")).toBe("_blank");

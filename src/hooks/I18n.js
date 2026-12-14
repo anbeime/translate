@@ -41,13 +41,25 @@ export const useI18n = () => {
 
 /**
  * 获取翻译相关的 Markdown 异步静态文档内容自定义 Hook
+ *
+ * 知易自建版：优先读取扩展包内的本地文档（public/docs/*.md），
+ * 避免每次打开「关于」页都向上游 GitHub 发请求，且断网可用。
+ * 本地文档缺失时才回退到远程 README（URL_RAW_PREFIX）。
+ *
  * @param {string} key 文档文件名键值
  * @returns {object} fetch 异步加载状态
  */
 export const useI18nMd = (key) => {
   const i18n = useI18n();
   const fileName = i18n(key, "");
-  // 从指定的 CDN 或是仓库根路径下载对应的 md 文件
-  const url = fileName ? `${URL_RAW_PREFIX}/${fileName}` : "";
-  return useGet(url);
+
+  // 两个 useGet 都必须无条件调用，否则违反 Hooks 规则。
+  const local = useGet(fileName ? `docs/${fileName}` : "");
+  const remote = useGet(
+    fileName && local.error ? `${URL_RAW_PREFIX}/${fileName}` : ""
+  );
+
+  if (!fileName) return local;
+  // 本地命中即用本地；本地失败才回退远程。
+  return local.error ? remote : local;
 };

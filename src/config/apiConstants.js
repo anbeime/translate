@@ -274,8 +274,10 @@ export const API_SPE_TYPES = {
     OPT_TRANS_EPHONEAI,
     OPT_TRANS_APIMART,
   ]),
-  // 官方推荐/赞助商的翻译服务
-  sponsors: new Set([OPT_TRANS_EPHONEAI, OPT_TRANS_APIMART]),
+  // 官方推荐/赞助商的翻译服务。
+  // 知易自建版：清空该集合，移除上游赞助商（ePhoneAI / APIMart）的推荐位标记。
+  // 这两个服务本身仍保留在 provider 列表中可用，只是不再被标为「赞助商推荐」。
+  sponsors: new Set([]),
   // 暗黑模式下图标反色
   darkIcon: new Set([
     OPT_TRANS_SILICONFLOW,

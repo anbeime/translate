@@ -209,7 +209,7 @@
       </div>
       <div class="links-secondary">
         <a id="file-link" href="/file-translate.html">文件翻译 / File Translate</a>
-        <a href="https://github.com/fishjar/kiss-translator" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/anbeime/translate" target="_blank" rel="noopener noreferrer">GitHub</a>
       </div>
     </div>
   </div>
@@ -227,10 +227,16 @@
       } catch (e) {}
 
       // 2. 动态校正相对路径（确保深层子路径下返回部署根路径）
+      // 仓库名需与 GitHub Pages 部署路径一致；本项目仓库为 translate。
       try {
+        var REPO = "translate";
         var path = window.location.pathname || "/";
-        var match = path.match(/^(.*\/kiss-translator\/)/);
-        var base = match ? match[1] : (path.startsWith("/kiss-translator") ? "/kiss-translator/" : "/");
+        var match = path.match(new RegExp("^(.*\\/" + REPO + "\\/)"));
+        var base = match
+          ? match[1]
+          : path.startsWith("/" + REPO)
+            ? "/" + REPO + "/"
+            : "/";
         var homeLink = document.getElementById("home-link");
         var optionsLink = document.getElementById("options-link");
         var fileLink = document.getElementById("file-link");

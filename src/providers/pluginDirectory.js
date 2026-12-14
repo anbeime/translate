@@ -7,9 +7,9 @@ import { validateCapabilities } from "./instances";
 import { assertPluginCompatibility } from "./compatibility";
 
 export const OFFICIAL_REPOSITORY =
-  "https://github.com/fishjar/kiss-translator-plugins";
+  "https://github.com/anbeime/skill";
 const RAW_GITHUB = "https://raw.githubusercontent.com/";
-export const OFFICIAL_BASE = `${RAW_GITHUB}fishjar/kiss-translator-plugins/dist/`;
+export const OFFICIAL_BASE = `${RAW_GITHUB}anbeime/skill/dist/`;
 export const COMMUNITY_PAGE_SIZE = 10;
 const COMMUNITY_RESULT_LIMIT = 1000;
 const PREFIX = "kiss-plugin-directory-v1:";

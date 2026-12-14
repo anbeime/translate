@@ -312,9 +312,9 @@ describe("EPUB 翻译流水线单元测试", () => {
     // 3. 验证章节末尾包含框住的注明与主页链接（由 KISS Translator 制作）
     const ch1 = fflate.strFromU8(unpacked["OEBPS/ch1.xhtml"]);
     expect(ch1).toContain("kt-epub-footer");
-    expect(ch1).toContain("https://github.com/fishjar/kiss-translator");
+    expect(ch1).toContain("https://github.com/anbeime/translate");
     expect(ch1).toContain(
-      '由 <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a> 制作'
+      '由 <a href="https://github.com/anbeime/translate">ZhiYi Translate</a> 制作'
     );
   });
 
@@ -364,16 +364,16 @@ describe("EPUB 翻译流水线单元测试", () => {
     const ch1 = fflate.strFromU8(unpacked["OEBPS/ch1.xhtml"]);
     expect(ch1).toContain("太阳正在升起。");
     expect(ch1).toContain("kt-epub-footer");
-    expect(ch1).toContain("https://github.com/fishjar/kiss-translator");
+    expect(ch1).toContain("https://github.com/anbeime/translate");
     expect(ch1).toContain(
-      '由 <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a> 制作'
+      '由 <a href="https://github.com/anbeime/translate">ZhiYi Translate</a> 制作'
     );
 
     // 第 2 章保持原文章节且同样包含底部注明
     const ch2 = fflate.strFromU8(unpacked["OEBPS/ch2.xhtml"]);
     expect(ch2).toContain("Chapter 2 raw text.");
     expect(ch2).toContain("kt-epub-footer");
-    expect(ch2).toContain("https://github.com/fishjar/kiss-translator");
+    expect(ch2).toContain("https://github.com/anbeime/translate");
   });
 
   test("exportEpubFromChapterStates: 未完成的 busy 或 idle 草稿章节绝不导出为译文，且判定 hasAnyTranslated 为 false（修复问题 2）", async () => {
@@ -435,36 +435,36 @@ describe("EPUB 翻译流水线单元测试", () => {
   test("多语言 footer 生成与导出测试", async () => {
     // 1. 默认与中文简体
     expect(EPUB_FOOTER_HTML).toContain(
-      '由 <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a> 制作'
+      '由 <a href="https://github.com/anbeime/translate">ZhiYi Translate</a> 制作'
     );
     expect(getEpubFooterHtml("zh")).toContain(
-      '由 <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a> 制作'
+      '由 <a href="https://github.com/anbeime/translate">ZhiYi Translate</a> 制作'
     );
     expect(getEpubFooterHtml("zh-CN")).toContain(
-      '由 <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a> 制作'
+      '由 <a href="https://github.com/anbeime/translate">ZhiYi Translate</a> 制作'
     );
 
     // 2. 繁体中文
     expect(getEpubFooterHtml("zh-TW")).toContain(
-      '由 <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a> 製作'
+      '由 <a href="https://github.com/anbeime/translate">ZhiYi Translate</a> 製作'
     );
 
     // 3. 英文
     expect(getEpubFooterHtml("en")).toContain(
-      'Made by <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a>'
+      'Made by <a href="https://github.com/anbeime/translate">ZhiYi Translate</a>'
     );
     expect(getEpubFooterHtml("en-US")).toContain(
-      'Made by <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a>'
+      'Made by <a href="https://github.com/anbeime/translate">ZhiYi Translate</a>'
     );
 
     // 4. 日文
     expect(getEpubFooterHtml("ja")).toContain(
-      '<a href="https://github.com/fishjar/kiss-translator">KISS Translator</a> で制作'
+      '<a href="https://github.com/anbeime/translate">ZhiYi Translate</a> で制作'
     );
 
     // 5. 韩文
     expect(getEpubFooterHtml("ko")).toContain(
-      '<a href="https://github.com/fishjar/kiss-translator">KISS Translator</a> 제작'
+      '<a href="https://github.com/anbeime/translate">ZhiYi Translate</a> 제작'
     );
 
     // 6. 导出到英文时，章节末尾应注入英文注明
@@ -480,7 +480,7 @@ describe("EPUB 翻译流水线单元测试", () => {
     const unpacked = fflate.unzipSync(uint8Array);
     const ch1 = fflate.strFromU8(unpacked["OEBPS/ch1.xhtml"]);
     expect(ch1).toContain(
-      'Made by <a href="https://github.com/fishjar/kiss-translator">KISS Translator</a>'
+      'Made by <a href="https://github.com/anbeime/translate">ZhiYi Translate</a>'
     );
   });
 

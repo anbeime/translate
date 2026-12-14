@@ -68,7 +68,7 @@ export default function FileTranslateToolbar({
             component="a"
             href={
               process.env.REACT_APP_SITEURL ||
-              "https://kiss-translator.rayjar.com"
+              "https://github.com/anbeime/translate"
             }
             target="_blank"
             rel="noreferrer noopener"

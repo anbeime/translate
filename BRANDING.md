@@ -102,6 +102,61 @@ SITE_ORIGIN_DEV=https://github.com/anbeime/translate
 
 这是调这些平台时带的来源标识（用于对方统计用量），改成知易标识。
 
+### 8. 全站链接去上游化
+
+上游在 UI、README、EPUB 页脚等处散布了大量指向 `fishjar/*` 与
+`kiss-translator.rayjar.com` 的链接。本项目已系统性替换：
+
+| 位置 | 上游 | 现在 |
+|---|---|---|
+| `src/config/url.js` | `fishjar/kiss-worker` 等 4 个仓库 | `anbeime/*` |
+| `src/homepage/content.js` | 32 处仓库/商店/社群链接 | 知易仓库 + Discussions |
+| `src/views/Popup/supportLinks.js` | 商店评价页 + 上游赞赏页 | 知易仓库 |
+| `src/providers/pluginDirectory.js` | `fishjar/kiss-translator-plugins` | `anbeime/skill` |
+| `src/views/Options/Apis.js` | 上游 `custom-api_v2.md` | 知易仓库 |
+| `src/libs/epub/epubPacker.js` | EPUB 页脚署名 | 知易仓库 + 新品牌名 |
+| `public/404.html` | 硬编码 `/kiss-translator/` 子路径 | 改为 `/translate/` |
+
+> `404.html` 的改动是**功能性**的：它硬编码了仓库名用于 GitHub Pages
+> 子路径推断，不改的话知易部署到 Pages 后 404 页会跳错路径。
+
+### 9. 移除赞助商推广位
+
+上游把 `ePhoneAI` / `APIMart` 标为「官方推荐赞助商」：
+
+```js
+// src/config/apiConstants.js
+sponsors: new Set([]),   // 原为 new Set([OPT_TRANS_EPHONEAI, OPT_TRANS_APIMART])
+```
+
+**两个服务本身仍保留可用**，只是不再被标为赞助商推荐位。
+
+### 10. 社群二维码替换
+
+上游的赞赏二维码（`sponsorship_wx.jpg`）替换为知易自己的
+**微信群 + 公众号**双二维码：
+
+- `public/images/wechat-qr.jpg` —— 微信群
+- `public/images/gzh-qr-topgo.jpg` —— 公众号
+
+同时把 10 个语言包的 `donationTitle` / `donationSubtitle` 从「赞赏支持」
+改为「加入社群」。
+
+### 11. 「关于」页改为读本地文档
+
+上游「关于」页通过 `URL_RAW_PREFIX` **联网拉取 GitHub 上的 README.md** 渲染。
+本项目改为**优先读扩展包内的本地文档**：
+
+```
+public/docs/README.md       # 中文
+public/docs/README.en.md    # 英文
+```
+
+`src/hooks/I18n.js` 的 `useI18nMd` 改为：本地命中即用本地，
+本地失败才回退远程（两个 `useGet` 都无条件调用，避免违反 Hooks 规则）。
+
+**效果**：打开「关于」页不再发出网请求，断网也能看到完整说明。
+
 ---
 
 ## 刻意**没有**改的地方
@@ -132,6 +187,11 @@ await browser.runtime.openOptionsPage();
 ```
 
 与这个变量无关。它只在 Web/油猴端才用。保留原样。
+
+### `src/scripts/build-safari.js`
+
+Safari 包标识符 `com.fishjar.kiss-translator` 未改——它只是打包元数据，
+不影响扩展运行；改动反而可能影响已签名版本。按需再改。
 
 ---
 

@@ -230,7 +230,7 @@ test("community discovery filters official, archived, forked, invalid and duplic
     items: [
       repo("author/plugin"),
       repo("AUTHOR/PLUGIN"),
-      repo("fishjar/kiss-translator-plugins"),
+      repo("anbeime/skill"),
       repo("a/fork", { fork: true }),
       repo("a/old", { archived: true }),
       repo("../evil"),

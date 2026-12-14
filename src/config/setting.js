@@ -55,7 +55,7 @@ export const OPT_POPUP_DEFAULT_VIEW_ALL = [
 
 // 默认不参与整页翻译的网站黑名单 (例如翻译工具本身、特定系统页，避免死循环翻译)
 export const DEFAULT_BLACKLIST = [
-  "https://fishjar.github.io/kiss-translator/options.html",
+  "https://github.com/anbeime/translate",
   "https://translate.google.com",
   "https://www.deepl.com/translator",
 ];

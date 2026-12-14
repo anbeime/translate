@@ -93,7 +93,7 @@ export const RU_I18N = {
   subtitle_playground_ai_stats: `ИИ: протокол {protocol}, блоков {chunks}, запросов {requests}, повторов {retries}, запасных реплик {fallbacks}, некорректных ответов {invalid}`,
 
   // --- 通用 ---
-  app_name: `KISS Translator`,
+  app_name: `ZhiYi Translate`,
   translate: `Перевести`,
   translate_alt: `Перевести`,
   basic_setting: `Основные настройки`,
@@ -597,8 +597,8 @@ export const RU_I18N = {
   clipboard_permission_required: `Нет доступа к буферу обмена. Нажмите, чтобы выдать разрешение заново`,
   clipboard_permission_granted: `Автоперевод буфера обмена включён`,
   clipboard_permission_denied: `Доступ к буферу обмена не выдан, функция осталась отключённой`,
-  comment_support: `Оставить хороший отзыв`,
-  appreciate_support: `Поддержать автора`,
+  comment_support: `Домашняя страница проекта`,
+  appreciate_support: `Присоединиться к сообществу`,
   toggle_transbox: `Открыть/закрыть окно перевода`,
   copy: `Копировать`,
   paste: `Вставить`,

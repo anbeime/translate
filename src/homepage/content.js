@@ -39,7 +39,7 @@ const createInstalls = (language, meta = {}) => {
     {
       name: "Edge",
       meta: meta.extension || "Browser extension",
-      href: `https://microsoftedge.microsoft.com/addons/detail/%E7%AE%80%E7%BA%A6%E7%BF%BB%E8%AF%91/jemckldkclkinpjighnoilpbldbdmmlh?hl=${locales.chromium}`,
+      href: `https://github.com/anbeime/translate?hl=${locales.chromium}`,
     },
     {
       name: "Firefox",
@@ -49,7 +49,7 @@ const createInstalls = (language, meta = {}) => {
     {
       name: "Thunderbird",
       meta: meta.release || "Release package",
-      href: "https://github.com/fishjar/kiss-translator/releases",
+      href: "https://github.com/anbeime/translate/releases",
     },
     {
       name: "Userscript",
@@ -68,10 +68,10 @@ const baseContent = {
   en: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "Support the project",
+    donationTitle: "Join the community",
     donationSubtitle:
-      "If KISS Translator helps you, your support helps keep it maintained.",
-    donationImageAlt: "Donation QR codes",
+      "Scan to join the ZhiYi WeChat group, or follow our official account for updates.",
+    donationImageAlt: "ZhiYi community QR codes",
     languageLabel: "Language",
     themeLight: "Switch to light mode",
     themeDark: "Switch to dark mode",
@@ -80,7 +80,7 @@ const baseContent = {
     title:
       "Minimalist. Open-source. An all-scenario geek-style translation tool.",
     subtitle:
-      "KISS Translator brings page translation, selection lookup, input-box translation, and YouTube subtitles into one lightweight browser extension and userscript.",
+      "ZhiYi Translate brings page translation, selection lookup, input-box translation, and YouTube subtitles into one lightweight browser extension and userscript.",
     installExtension: "Install Extension",
     installUserscript: "Install Userscript",
     openOptions: "Open Script Settings",
@@ -89,10 +89,10 @@ const baseContent = {
     status: ["Extension", "Userscript", "AI APIs", "Rules", "Sync"],
     installTitle: "Install targets",
     installSubtitle: "Pick the client that fits your browser and workflow.",
-    videoTitle: "See KISS Translator in action",
+    videoTitle: "See ZhiYi Translate in action",
     videoSubtitle:
       "Watch these introductions to explore the main features and workflows.",
-    videoLabel: "KISS Translator introduction video",
+    videoLabel: "ZhiYi Translate introduction video",
     watchOnYouTube: "Watch on YouTube",
     featureTitle: "Translation workspace",
     featureSubtitle:
@@ -173,197 +173,197 @@ const ecosystemProjects = {
       name: "kiss-translator-plugins",
       description:
         "Official provider plugin ecosystem with translation providers, templates, and specs.",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "Private data sync for KISS Translator, deployable to Cloudflare Workers or self-hosted with Docker.",
-      href: "https://github.com/fishjar/kiss-worker",
+        "Private data sync for ZhiYi Translate, deployable to Cloudflare Workers or self-hosted with Docker.",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
       description:
-        "Collects and generates website compatibility subscription rules for KISS Translator.",
-      href: "https://github.com/fishjar/kiss-rules",
+        "Collects and generates website compatibility subscription rules for ZhiYi Translate.",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   zh_CN: [
     {
       name: "kiss-translator-plugins",
       description:
-        "KISS Translator 官方接口插件生态库，提供常用 AI/翻译模型插件与开发模板。",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "ZhiYi Translate 官方接口插件生态库，提供常用 AI/翻译模型插件与开发模板。",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "KISS Translator 的私有数据同步服务，可部署到 Cloudflare Workers 或通过 Docker 自托管。",
-      href: "https://github.com/fishjar/kiss-worker",
+        "ZhiYi Translate 的私有数据同步服务，可部署到 Cloudflare Workers 或通过 Docker 自托管。",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
-      description: "收录并生成 KISS Translator 的网页适配订阅规则。",
-      href: "https://github.com/fishjar/kiss-rules",
+      description: "收录并生成 ZhiYi Translate 的网页适配订阅规则。",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   zh_TW: [
     {
       name: "kiss-translator-plugins",
       description:
-        "KISS Translator 官方介面外掛生態庫，提供常用 AI/翻譯模型外掛與開發範本。",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "ZhiYi Translate 官方介面外掛生態庫，提供常用 AI/翻譯模型外掛與開發範本。",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "KISS Translator 的私有資料同步服務，可部署至 Cloudflare Workers 或透過 Docker 自行架設。",
-      href: "https://github.com/fishjar/kiss-worker",
+        "ZhiYi Translate 的私有資料同步服務，可部署至 Cloudflare Workers 或透過 Docker 自行架設。",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
-      description: "收錄並產生 KISS Translator 的網站相容性訂閱規則。",
-      href: "https://github.com/fishjar/kiss-rules",
+      description: "收錄並產生 ZhiYi Translate 的網站相容性訂閱規則。",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   ja: [
     {
       name: "kiss-translator-plugins",
       description:
-        "KISS Translator 公式 API プラグインエコシステム。各種 AI・翻訳プラグインとテンプレートを提供。",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "ZhiYi Translate 公式 API プラグインエコシステム。各種 AI・翻訳プラグインとテンプレートを提供。",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "KISS Translator のプライベートデータ同期サービス。Cloudflare Workers または Docker でセルフホストできます。",
-      href: "https://github.com/fishjar/kiss-worker",
+        "ZhiYi Translate のプライベートデータ同期サービス。Cloudflare Workers または Docker でセルフホストできます。",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
       description:
-        "KISS Translator 向けの Web サイト互換サブスクリプションルールを収集・生成します。",
-      href: "https://github.com/fishjar/kiss-rules",
+        "ZhiYi Translate 向けの Web サイト互換サブスクリプションルールを収集・生成します。",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   ko: [
     {
       name: "kiss-translator-plugins",
       description:
-        "KISS Translator 공식 API 플러그인 생태계 저장소로 주요 AI 및 번역 서비스 플러그인과 템플릿을 제공합니다.",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "ZhiYi Translate 공식 API 플러그인 생태계 저장소로 주요 AI 및 번역 서비스 플러그인과 템플릿을 제공합니다.",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "KISS Translator용 비공개 데이터 동기화 서비스로, Cloudflare Workers 또는 Docker에 직접 배포할 수 있습니다.",
-      href: "https://github.com/fishjar/kiss-worker",
+        "ZhiYi Translate용 비공개 데이터 동기화 서비스로, Cloudflare Workers 또는 Docker에 직접 배포할 수 있습니다.",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
       description:
-        "KISS Translator의 웹사이트 호환 구독 규칙을 수집하고 생성합니다.",
-      href: "https://github.com/fishjar/kiss-rules",
+        "ZhiYi Translate의 웹사이트 호환 구독 규칙을 수집하고 생성합니다.",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   fr: [
     {
       name: "kiss-translator-plugins",
       description:
-        "Écosystème officiel de plugins de fournisseurs pour KISS Translator, avec modèles et spécifications.",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "Écosystème officiel de plugins de fournisseurs pour ZhiYi Translate, avec modèles et spécifications.",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "Service privé de synchronisation pour KISS Translator, déployable sur Cloudflare Workers ou auto-hébergeable avec Docker.",
-      href: "https://github.com/fishjar/kiss-worker",
+        "Service privé de synchronisation pour ZhiYi Translate, déployable sur Cloudflare Workers ou auto-hébergeable avec Docker.",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
       description:
-        "Collecte et génère des règles d'abonnement de compatibilité Web pour KISS Translator.",
-      href: "https://github.com/fishjar/kiss-rules",
+        "Collecte et génère des règles d'abonnement de compatibilité Web pour ZhiYi Translate.",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   de: [
     {
       name: "kiss-translator-plugins",
       description:
-        "Offizielles Anbieter-Plugin-Ökosystem für KISS Translator mit Vorlagen und Spezifikationen.",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "Offizielles Anbieter-Plugin-Ökosystem für ZhiYi Translate mit Vorlagen und Spezifikationen.",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "Privater Datensynchronisierungsdienst für KISS Translator, bereitstellbar auf Cloudflare Workers oder selbst gehostet mit Docker.",
-      href: "https://github.com/fishjar/kiss-worker",
+        "Privater Datensynchronisierungsdienst für ZhiYi Translate, bereitstellbar auf Cloudflare Workers oder selbst gehostet mit Docker.",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
       description:
-        "Sammelt und erzeugt Website-Kompatibilitätsregeln für KISS Translator-Abonnements.",
-      href: "https://github.com/fishjar/kiss-rules",
+        "Sammelt und erzeugt Website-Kompatibilitätsregeln für ZhiYi Translate-Abonnements.",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   es: [
     {
       name: "kiss-translator-plugins",
       description:
-        "Ecosistema oficial de plugins de proveedores para KISS Translator, con plantillas y especificaciones.",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "Ecosistema oficial de plugins de proveedores para ZhiYi Translate, con plantillas y especificaciones.",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "Servicio privado de sincronización para KISS Translator, desplegable en Cloudflare Workers o autoalojado con Docker.",
-      href: "https://github.com/fishjar/kiss-worker",
+        "Servicio privado de sincronización para ZhiYi Translate, desplegable en Cloudflare Workers o autoalojado con Docker.",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
       description:
-        "Recopila y genera reglas de suscripción de compatibilidad web para KISS Translator.",
-      href: "https://github.com/fishjar/kiss-rules",
+        "Recopila y genera reglas de suscripción de compatibilidad web para ZhiYi Translate.",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   vi: [
     {
       name: "kiss-translator-plugins",
       description:
-        "Hệ sinh thái plugin chính thức cho KISS Translator với các nhà cung cấp dịch vụ và mẫu phát triển.",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "Hệ sinh thái plugin chính thức cho ZhiYi Translate với các nhà cung cấp dịch vụ và mẫu phát triển.",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "Dịch vụ đồng bộ dữ liệu riêng tư cho KISS Translator, có thể triển khai trên Cloudflare Workers hoặc tự lưu trữ bằng Docker.",
-      href: "https://github.com/fishjar/kiss-worker",
+        "Dịch vụ đồng bộ dữ liệu riêng tư cho ZhiYi Translate, có thể triển khai trên Cloudflare Workers hoặc tự lưu trữ bằng Docker.",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
       description:
-        "Thu thập và tạo các quy tắc đăng ký tương thích trang web cho KISS Translator.",
-      href: "https://github.com/fishjar/kiss-rules",
+        "Thu thập và tạo các quy tắc đăng ký tương thích trang web cho ZhiYi Translate.",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
   ru: [
     {
       name: "kiss-translator-plugins",
       description:
-        "Официальная экосистема плагинов провайдеров для KISS Translator с шаблонами и спецификациями.",
-      href: "https://github.com/fishjar/kiss-translator-plugins",
+        "Официальная экосистема плагинов провайдеров для ZhiYi Translate с шаблонами и спецификациями.",
+      href: "https://github.com/anbeime/skill",
     },
     {
       name: "kiss-worker",
       description:
-        "Сервис приватной синхронизации данных KISS Translator с развёртыванием в Cloudflare Workers или самостоятельным размещением через Docker.",
-      href: "https://github.com/fishjar/kiss-worker",
+        "Сервис приватной синхронизации данных ZhiYi Translate с развёртыванием в Cloudflare Workers или самостоятельным размещением через Docker.",
+      href: "https://github.com/anbeime/kiss-worker",
     },
     {
       name: "kiss-rules",
       description:
-        "Собирает и создаёт правила подписки для совместимости сайтов с KISS Translator.",
-      href: "https://github.com/fishjar/kiss-rules",
+        "Собирает и создаёт правила подписки для совместимости сайтов с ZhiYi Translate.",
+      href: "https://github.com/anbeime/kiss-rules",
     },
   ],
 };
@@ -372,10 +372,10 @@ const translations = {
   zh_CN: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "赞赏支持",
+    donationTitle: "加入社群",
     donationSubtitle:
-      "如果 KISS Translator 对你有所帮助，欢迎赞赏支持作者继续维护！",
-    donationImageAlt: "赞赏收款二维码",
+      "扫码加入知易微信群，或关注公众号获取更新与使用帮助。",
+    donationImageAlt: "知易社群二维码",
     languageLabel: "语言",
     themeLight: "切换到亮色模式",
     themeDark: "切换到暗色模式",
@@ -383,7 +383,7 @@ const translations = {
     eyebrow: "开源翻译工具箱，为可控而设计",
     title: "简约。开源。全场景极客式翻译工具。",
     subtitle:
-      "KISS Translator 将网页翻译、划词查询、输入框翻译和 YouTube 字幕整合到一个轻量的浏览器扩展与油猴脚本中。",
+      "ZhiYi Translate 将网页翻译、划词查询、输入框翻译和 YouTube 字幕整合到一个轻量的浏览器扩展与油猴脚本中。",
     installExtension: "安装扩展",
     installUserscript: "安装脚本",
     openOptions: "打开脚本设置",
@@ -394,8 +394,8 @@ const translations = {
     installSubtitle: "选择适合你的浏览器和使用方式的客户端。",
     videoTitle: "视频介绍",
     videoSubtitle:
-      "通过这些介绍视频了解 KISS Translator 的主要功能和使用方式。",
-    videoLabel: "KISS Translator 介绍视频",
+      "通过这些介绍视频了解 ZhiYi Translate 的主要功能和使用方式。",
+    videoLabel: "ZhiYi Translate 介绍视频",
     watchOnYouTube: "在 YouTube 观看",
     featureTitle: "翻译工作台",
     featureSubtitle:
@@ -457,10 +457,10 @@ const translations = {
   zh_TW: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "贊賞支持",
+    donationTitle: "加入社群",
     donationSubtitle:
-      "如果 KISS Translator 對你有所幫助，歡迎贊賞支持作者繼續維護！",
-    donationImageAlt: "贊賞收款 QR Code",
+      "掃碼加入知易微信群，或關注公眾號獲取更新與使用幫助。",
+    donationImageAlt: "知易社群 QR Code",
     languageLabel: "語言",
     themeLight: "切換到亮色模式",
     themeDark: "切換到暗色模式",
@@ -468,7 +468,7 @@ const translations = {
     eyebrow: "開源翻譯工具箱，為可控而設計",
     title: "簡約。開源。全場景極客式翻譯工具。",
     subtitle:
-      "KISS Translator 將網頁翻譯、劃詞查詢、輸入框翻譯和 YouTube 字幕整合到輕量的瀏覽器擴充套件與使用者腳本中。",
+      "ZhiYi Translate 將網頁翻譯、劃詞查詢、輸入框翻譯和 YouTube 字幕整合到輕量的瀏覽器擴充套件與使用者腳本中。",
     installExtension: "安裝擴充套件",
     installUserscript: "安裝腳本",
     openOptions: "開啟腳本設定",
@@ -479,8 +479,8 @@ const translations = {
     installSubtitle: "選擇適合你的瀏覽器與工作流程的用戶端。",
     videoTitle: "影片介紹",
     videoSubtitle:
-      "透過這些介紹影片瞭解 KISS Translator 的主要功能與使用方式。",
-    videoLabel: "KISS Translator 介紹影片",
+      "透過這些介紹影片瞭解 ZhiYi Translate 的主要功能與使用方式。",
+    videoLabel: "ZhiYi Translate 介紹影片",
     watchOnYouTube: "在 YouTube 觀看",
     featureTitle: "翻譯工作台",
     featureSubtitle: "覆蓋閱讀、劃詞、寫作、影片字幕和自訂介面的緊湊能力面板。",
@@ -541,10 +541,10 @@ const translations = {
   ja: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "開発を支援",
+    donationTitle: "コミュニティに参加",
     donationSubtitle:
-      "KISS Translator が役立ちましたら、継続的なメンテナンスへのご支援をお願いします。",
-    donationImageAlt: "寄付用 QR コード",
+      "QR コードから WeChat グループに参加するか、公式アカウントで更新情報を入手できます。",
+    donationImageAlt: "ZhiYi コミュニティ QR コード",
     languageLabel: "言語",
     themeLight: "ライトモードに切り替え",
     themeDark: "ダークモードに切り替え",
@@ -552,7 +552,7 @@ const translations = {
     eyebrow: "オープンソース翻訳ツールキット、制御性を重視した設計",
     title: "ミニマル。オープンソース。全シーン対応のギークスタイル翻訳ツール。",
     subtitle:
-      "KISS Translator はページ翻訳、選択テキスト翻訳、入力欄翻訳、YouTube 字幕翻訳を軽量な拡張機能とユーザースクリプトにまとめます。",
+      "ZhiYi Translate はページ翻訳、選択テキスト翻訳、入力欄翻訳、YouTube 字幕翻訳を軽量な拡張機能とユーザースクリプトにまとめます。",
     installExtension: "拡張機能を入手",
     installUserscript: "スクリプトを入手",
     openOptions: "スクリプト設定を開く",
@@ -563,8 +563,8 @@ const translations = {
     installSubtitle: "ブラウザと使い方に合うクライアントを選べます。",
     videoTitle: "紹介動画",
     videoSubtitle:
-      "紹介動画で KISS Translator の主な機能と使い方をご覧ください。",
-    videoLabel: "KISS Translator 紹介動画",
+      "紹介動画で ZhiYi Translate の主な機能と使い方をご覧ください。",
+    videoLabel: "ZhiYi Translate 紹介動画",
     watchOnYouTube: "YouTube で見る",
     featureTitle: "翻訳ワークスペース",
     featureSubtitle:
@@ -626,10 +626,10 @@ const translations = {
   ko: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "프로젝트 후원",
+    donationTitle: "커뮤니티 참여",
     donationSubtitle:
-      "KISS Translator가 도움이 되었다면 지속적인 유지 관리를 위해 후원해 주세요.",
-    donationImageAlt: "후원 결제 QR 코드",
+      "QR 코드로 WeChat 그룹에 참여하거나 공식 계정에서 업데이트를 확인하세요.",
+    donationImageAlt: "ZhiYi 커뮤니티 QR 코드",
     languageLabel: "언어",
     themeLight: "라이트 모드로 전환",
     themeDark: "다크 모드로 전환",
@@ -637,7 +637,7 @@ const translations = {
     eyebrow: "오픈 소스 번역 도구 키트, 제어성을 위한 설계",
     title: "미니멀. 오픈 소스. 모든 상황을 위한 긱(Geek) 스타일 번역 도구.",
     subtitle:
-      "KISS Translator는 웹페이지 번역, 선택 번역, 입력창 번역, YouTube 자막 번역을 가벼운 브라우저 확장과 유저스크립트로 제공합니다.",
+      "ZhiYi Translate는 웹페이지 번역, 선택 번역, 입력창 번역, YouTube 자막 번역을 가벼운 브라우저 확장과 유저스크립트로 제공합니다.",
     installExtension: "확장 설치",
     installUserscript: "스크립트 설치",
     openOptions: "스크립트 설정 열기",
@@ -648,8 +648,8 @@ const translations = {
     installSubtitle: "브라우저와 작업 방식에 맞는 클라이언트를 선택하세요.",
     videoTitle: "소개 동영상",
     videoSubtitle:
-      "소개 동영상에서 KISS Translator의 주요 기능과 사용 방법을 확인하세요.",
-    videoLabel: "KISS Translator 소개 동영상",
+      "소개 동영상에서 ZhiYi Translate의 주요 기능과 사용 방법을 확인하세요.",
+    videoLabel: "ZhiYi Translate 소개 동영상",
     watchOnYouTube: "YouTube에서 보기",
     featureTitle: "번역 작업 공간",
     featureSubtitle:
@@ -711,10 +711,10 @@ const translations = {
   fr: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "Soutenir le projet",
+    donationTitle: "Rejoindre la communauté",
     donationSubtitle:
-      "Si KISS Translator vous est utile, votre soutien aide à poursuivre sa maintenance.",
-    donationImageAlt: "Codes QR pour les dons",
+      "Scannez pour rejoindre le groupe WeChat ZhiYi ou suivez notre compte officiel.",
+    donationImageAlt: "Codes QR de la communauté ZhiYi",
     languageLabel: "Langue",
     themeLight: "Passer au mode clair",
     themeDark: "Passer au mode sombre",
@@ -724,7 +724,7 @@ const translations = {
     title:
       "Minimaliste. Open source. Un outil de traduction style geek tout-terrain.",
     subtitle:
-      "KISS Translator regroupe traduction de pages, selection de texte, champs de saisie et sous-titres YouTube dans une extension et un userscript legers.",
+      "ZhiYi Translate regroupe traduction de pages, selection de texte, champs de saisie et sous-titres YouTube dans une extension et un userscript legers.",
     installExtension: "Installer l'extension",
     installUserscript: "Installer le script",
     openOptions: "Ouvrir les paramètres du script",
@@ -736,8 +736,8 @@ const translations = {
       "Choisissez le client adapte a votre navigateur et a votre flux de travail.",
     videoTitle: "Vidéos de présentation",
     videoSubtitle:
-      "Découvrez les principales fonctions et méthodes de travail de KISS Translator.",
-    videoLabel: "Vidéo de présentation de KISS Translator",
+      "Découvrez les principales fonctions et méthodes de travail de ZhiYi Translate.",
+    videoLabel: "Vidéo de présentation de ZhiYi Translate",
     watchOnYouTube: "Regarder sur YouTube",
     featureTitle: "Espace de traduction",
     featureSubtitle:
@@ -799,10 +799,10 @@ const translations = {
   de: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "Projekt unterstützen",
+    donationTitle: "Community beitreten",
     donationSubtitle:
-      "Wenn KISS Translator Ihnen hilft, unterstützen Sie gerne die weitere Pflege des Projekts.",
-    donationImageAlt: "QR-Codes für Spenden",
+      "Scannen Sie den QR-Code für die ZhiYi-WeChat-Gruppe oder folgen Sie unserem offiziellen Konto.",
+    donationImageAlt: "ZhiYi-Community-QR-Codes",
     languageLabel: "Sprache",
     themeLight: "Zum hellen Modus wechseln",
     themeDark: "Zum dunklen Modus wechseln",
@@ -811,7 +811,7 @@ const translations = {
     title:
       "Minimalistisch. Open-Source. Ein Allround-Geek-Style-Ubersetzungstool.",
     subtitle:
-      "KISS Translator bundelt Seitenubersetzung, Auswahlubersetzung, Eingabefeld-Ubersetzung und YouTube-Untertitel in einer schlanken Erweiterung und einem Userscript.",
+      "ZhiYi Translate bundelt Seitenubersetzung, Auswahlubersetzung, Eingabefeld-Ubersetzung und YouTube-Untertitel in einer schlanken Erweiterung und einem Userscript.",
     installExtension: "Erweiterung installieren",
     installUserscript: "Script installieren",
     openOptions: "Skripteinstellungen öffnen",
@@ -823,8 +823,8 @@ const translations = {
       "Wahlen Sie den Client fur Ihren Browser und Arbeitsablauf.",
     videoTitle: "Einführungsvideos",
     videoSubtitle:
-      "Lernen Sie die wichtigsten Funktionen und Arbeitsabläufe von KISS Translator kennen.",
-    videoLabel: "KISS Translator Einführungsvideo",
+      "Lernen Sie die wichtigsten Funktionen und Arbeitsabläufe von ZhiYi Translate kennen.",
+    videoLabel: "ZhiYi Translate Einführungsvideo",
     watchOnYouTube: "Auf YouTube ansehen",
     featureTitle: "Ubersetzungsarbeitsplatz",
     featureSubtitle:
@@ -886,10 +886,10 @@ const translations = {
   es: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "Apoya el proyecto",
+    donationTitle: "Únete a la comunidad",
     donationSubtitle:
-      "Si KISS Translator te resulta útil, tu apoyo ayuda a mantener el proyecto.",
-    donationImageAlt: "Códigos QR para donaciones",
+      "Escanea para unirte al grupo de WeChat de ZhiYi o sigue nuestra cuenta oficial.",
+    donationImageAlt: "Códigos QR de la comunidad ZhiYi",
     languageLabel: "Idioma",
     themeLight: "Cambiar a modo claro",
     themeDark: "Cambiar a modo oscuro",
@@ -898,7 +898,7 @@ const translations = {
     title:
       "Minimalista. Codigo abierto. Una herramienta de traduccion estilo geek para cualquier situacion.",
     subtitle:
-      "KISS Translator une traduccion de paginas, seleccion de texto, campos de entrada y subtitulos de YouTube en una extension y un userscript ligeros.",
+      "ZhiYi Translate une traduccion de paginas, seleccion de texto, campos de entrada y subtitulos de YouTube en una extension y un userscript ligeros.",
     installExtension: "Instalar extension",
     installUserscript: "Instalar script",
     openOptions: "Abrir configuración del script",
@@ -910,8 +910,8 @@ const translations = {
       "Elige el cliente que encaje con tu navegador y flujo de trabajo.",
     videoTitle: "Vídeos de introducción",
     videoSubtitle:
-      "Descubre las funciones y los flujos de trabajo principales de KISS Translator.",
-    videoLabel: "Vídeo de introducción de KISS Translator",
+      "Descubre las funciones y los flujos de trabajo principales de ZhiYi Translate.",
+    videoLabel: "Vídeo de introducción de ZhiYi Translate",
     watchOnYouTube: "Ver en YouTube",
     featureTitle: "Espacio de traduccion",
     featureSubtitle:
@@ -973,10 +973,10 @@ const translations = {
   vi: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "Ủng hộ dự án",
+    donationTitle: "Tham gia cộng đồng",
     donationSubtitle:
-      "Nếu KISS Translator hữu ích với bạn, hãy ủng hộ để tác giả tiếp tục duy trì dự án!",
-    donationImageAlt: "Mã QR ủng hộ",
+      "Quét mã để tham gia nhóm WeChat ZhiYi hoặc theo dõi tài khoản chính thức.",
+    donationImageAlt: "Mã QR cộng đồng ZhiYi",
     languageLabel: "Ngôn ngữ",
     themeLight: "Chuyển sang chế độ sáng",
     themeDark: "Chuyển sang chế độ tối",
@@ -985,7 +985,7 @@ const translations = {
     title:
       "Tối giản. Mã nguồn mở. Công cụ dịch thuật phong cách geek cho mọi tình huống.",
     subtitle:
-      "KISS Translator kết hợp dịch trang web, tra cứu văn bản được chọn, dịch trong ô nhập và phụ đề YouTube vào một tiện ích trình duyệt cùng userscript gọn nhẹ.",
+      "ZhiYi Translate kết hợp dịch trang web, tra cứu văn bản được chọn, dịch trong ô nhập và phụ đề YouTube vào một tiện ích trình duyệt cùng userscript gọn nhẹ.",
     installExtension: "Cài đặt tiện ích",
     installUserscript: "Cài đặt userscript",
     openOptions: "Mở cài đặt tập lệnh",
@@ -997,8 +997,8 @@ const translations = {
       "Chọn ứng dụng phù hợp với trình duyệt và cách làm việc của bạn.",
     videoTitle: "Video giới thiệu",
     videoSubtitle:
-      "Khám phá các tính năng và quy trình làm việc chính của KISS Translator qua các video này.",
-    videoLabel: "Video giới thiệu KISS Translator",
+      "Khám phá các tính năng và quy trình làm việc chính của ZhiYi Translate qua các video này.",
+    videoLabel: "Video giới thiệu ZhiYi Translate",
     watchOnYouTube: "Xem trên YouTube",
     installMeta: {
       extension: "Tiện ích trình duyệt",
@@ -1064,10 +1064,10 @@ const translations = {
   ru: {
     navGithub: "GitHub",
     navTelegram: "Telegram",
-    donationTitle: "Поддержать проект",
+    donationTitle: "Присоединиться к сообществу",
     donationSubtitle:
-      "Если KISS Translator вам полезен, поддержите дальнейшее развитие и сопровождение проекта.",
-    donationImageAlt: "QR-коды для пожертвований",
+      "Отсканируйте код, чтобы вступить в группу ZhiYi в WeChat, или подпишитесь на наш канал.",
+    donationImageAlt: "QR-коды сообщества ZhiYi",
     languageLabel: "Язык",
     themeLight: "Переключить на светлую тему",
     themeDark: "Переключить на тёмную тему",
@@ -1076,7 +1076,7 @@ const translations = {
       "Инструменты перевода с открытым исходным кодом, созданные для полного контроля",
     title: "Минимализм. Открытый код. Переводчик в стиле гик для любых задач.",
     subtitle:
-      "KISS Translator объединяет перевод веб-страниц, выделенного текста, полей ввода и субтитров YouTube в лёгком браузерном расширении и userscript.",
+      "ZhiYi Translate объединяет перевод веб-страниц, выделенного текста, полей ввода и субтитров YouTube в лёгком браузерном расширении и userscript.",
     installExtension: "Установить расширение",
     installUserscript: "Установить userscript",
     openOptions: "Открыть настройки скрипта",
@@ -1088,8 +1088,8 @@ const translations = {
       "Выберите клиент, подходящий для вашего браузера и рабочего процесса.",
     videoTitle: "Обзорные видео",
     videoSubtitle:
-      "Познакомьтесь с основными функциями и сценариями работы KISS Translator.",
-    videoLabel: "Обзорное видео KISS Translator",
+      "Познакомьтесь с основными функциями и сценариями работы ZhiYi Translate.",
+    videoLabel: "Обзорное видео ZhiYi Translate",
     watchOnYouTube: "Смотреть на YouTube",
     installMeta: {
       extension: "Расширение браузера",

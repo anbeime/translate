@@ -722,6 +722,13 @@ function Ecosystem({ content, tokens }) {
 }
 
 function Donation({ content, tokens }) {
+  // 知易社群：微信群 + 公众号双二维码并排展示。
+  // 图片放在 public/images/，用相对路径引用（扩展端为 chrome-extension:// 协议，
+  // 绝对 URL 会指向外部服务器，改本地文件无效）。
+  const qrCodes = [
+    { src: "./images/wechat-qr.jpg", label: "微信群" },
+    { src: "./images/gzh-qr-topgo.jpg", label: "公众号" },
+  ];
   return (
     <Box
       component="section"
@@ -735,20 +742,41 @@ function Donation({ content, tokens }) {
         subtitle={content.donationSubtitle}
       />
       <Box
-        component="img"
-        src="./images/sponsorship_wx.jpg"
-        alt={content.donationImageAlt}
-        loading="lazy"
         sx={{
-          display: "block",
-          width: 200,
-          maxWidth: "100%",
-          height: "auto",
-          mx: "auto",
-          bgcolor: "#fff",
-          borderRadius: 2,
+          display: "flex",
+          gap: { xs: 2, sm: 4 },
+          justifyContent: "center",
+          flexWrap: "wrap",
         }}
-      />
+      >
+        {qrCodes.map((qr) => (
+          <Box key={qr.src} sx={{ textAlign: "center" }}>
+            <Box
+              component="img"
+              src={qr.src}
+              alt={`${content.donationImageAlt} - ${qr.label}`}
+              loading="lazy"
+              sx={{
+                display: "block",
+                width: 200,
+                maxWidth: "100%",
+                height: "auto",
+                bgcolor: "#fff",
+                borderRadius: 2,
+              }}
+            />
+            <Box
+              sx={{
+                mt: 1,
+                fontSize: 13,
+                color: tokens.muted,
+              }}
+            >
+              {qr.label}
+            </Box>
+          </Box>
+        ))}
+      </Box>
     </Box>
   );
 }
